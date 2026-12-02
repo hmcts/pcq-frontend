@@ -9459,7 +9459,7 @@ const RAW_RUNTIME_STATE =
           ["html-minifier-terser", "npm:7.2.0"],\
           ["param-case", "npm:3.0.4"],\
           ["relateurl", "npm:0.2.7"],\
-          ["terser", "npm:5.51.2"]\
+          ["terser", "npm:5.51.4"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -11281,7 +11281,7 @@ const RAW_RUNTIME_STATE =
           ["schema-utils", "virtual:78393858a56beb82b951f4edc831064c7928f644c6339d3b58ee198ae5ed25aa78823cedb7ea340bbbc94e68cf48af359f2f45501e0a5302a22f656cff1aa02f#npm:4.8.1"],\
           ["sharp", null],\
           ["svgo", null],\
-          ["terser", "npm:5.51.2"],\
+          ["terser", "npm:5.51.4"],\
           ["uglify-js", null],\
           ["webpack", "virtual:4988fc10d27710cdb3e57dc0e556fd1d3b78e0a4d35d5725b1ddaa965a40cf5f6ea242a6d7b282a5264da04a4e9f3a153d26f33d87257cd2a848cb2105ced64c#npm:5.112.2"]\
         ],\
@@ -11724,7 +11724,7 @@ const RAW_RUNTIME_STATE =
           ["nopt", "npm:10.0.1"],\
           ["proc-log", "npm:7.0.0"],\
           ["semver", "npm:7.8.5"],\
-          ["tar", "npm:7.5.22"],\
+          ["tar", "npm:7.5.24"],\
           ["tinyglobby", "npm:0.2.17"],\
           ["undici", "npm:8.12.3"],\
           ["which", "npm:7.0.0"]\
@@ -13921,14 +13921,14 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["tar", [\
-      ["npm:7.5.22", {\
-        "packageLocation": "./.yarn/cache/tar-npm-7.5.22-4f603e5fa8-129606384b.zip/node_modules/tar/",\
+      ["npm:7.5.24", {\
+        "packageLocation": "./.yarn/cache/tar-npm-7.5.24-b10c5a5f74-9156541c8e.zip/node_modules/tar/",\
         "packageDependencies": [\
           ["@isaacs/fs-minipass", "npm:4.0.1"],\
           ["chownr", "npm:3.0.0"],\
           ["minipass", "npm:7.1.3"],\
           ["minizlib", "npm:3.1.0"],\
-          ["tar", "npm:7.5.22"],\
+          ["tar", "npm:7.5.24"],\
           ["yallist", "npm:5.0.0"]\
         ],\
         "linkType": "HARD"\
@@ -13977,14 +13977,14 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["terser", [\
-      ["npm:5.51.2", {\
-        "packageLocation": "./.yarn/cache/terser-npm-5.51.2-a9fef6e954-1cb6f4189e.zip/node_modules/terser/",\
+      ["npm:5.51.4", {\
+        "packageLocation": "./.yarn/cache/terser-npm-5.51.4-97eedc3171-d6460ed133.zip/node_modules/terser/",\
         "packageDependencies": [\
           ["@jridgewell/source-map", "npm:0.3.11"],\
           ["acorn", "npm:8.18.0"],\
           ["commander", "npm:2.20.3"],\
           ["source-map-support", "npm:0.5.21"],\
-          ["terser", "npm:5.51.2"]\
+          ["terser", "npm:5.51.4"]\
         ],\
         "linkType": "HARD"\
       }]\
