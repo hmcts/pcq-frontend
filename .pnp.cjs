@@ -36,7 +36,7 @@ const RAW_RUNTIME_STATE =
           ["@hmcts/properties-volume", "npm:1.4.1"],\
           ["@launchdarkly/node-server-sdk", "npm:9.17.1"],\
           ["@parcel/watcher", "npm:2.6.0"],\
-          ["@playwright/test", "npm:1.65.1"],\
+          ["@playwright/test", "npm:1.65.2"],\
           ["@stryker-mutator/core", "npm:10.1.1"],\
           ["@stryker-mutator/mocha-runner", "virtual:4988fc10d27710cdb3e57dc0e556fd1d3b78e0a4d35d5725b1ddaa965a40cf5f6ea242a6d7b282a5264da04a4e9f3a153d26f33d87257cd2a848cb2105ced64c#npm:10.1.1"],\
           ["ajv", "npm:8.20.0"],\
@@ -79,7 +79,7 @@ const RAW_RUNTIME_STATE =
           ["nunjucks", "virtual:4988fc10d27710cdb3e57dc0e556fd1d3b78e0a4d35d5725b1ddaa965a40cf5f6ea242a6d7b282a5264da04a4e9f3a153d26f33d87257cd2a848cb2105ced64c#npm:3.2.4"],\
           ["pa11y", "npm:10.0.0"],\
           ["permissions-policy", "npm:0.6.0"],\
-          ["playwright", "npm:1.65.1"],\
+          ["playwright", "npm:1.65.2"],\
           ["protected-characteristics-frontend", "workspace:."],\
           ["proxyquire", "npm:2.1.3"],\
           ["require-directory", "npm:2.1.1"],\
@@ -345,7 +345,7 @@ const RAW_RUNTIME_STATE =
           ["@azure/identity", "npm:4.14.0"],\
           ["@azure/logger", "npm:1.4.0"],\
           ["@azure/msal-browser", "npm:5.23.0"],\
-          ["@azure/msal-node", "npm:7.2.3"],\
+          ["@azure/msal-node", "npm:7.2.4"],\
           ["open", "npm:11.0.4"],\
           ["tslib", "npm:2.8.1"]\
         ],\
@@ -504,20 +504,20 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "HARD"\
       }],\
-      ["npm:16.17.0", {\
-        "packageLocation": "./.yarn/cache/@azure-msal-common-npm-16.17.0-912e797c9b-121182da7d.zip/node_modules/@azure/msal-common/",\
+      ["npm:16.18.0", {\
+        "packageLocation": "./.yarn/cache/@azure-msal-common-npm-16.18.0-1c9c1a9614-0087653111.zip/node_modules/@azure/msal-common/",\
         "packageDependencies": [\
-          ["@azure/msal-common", "npm:16.17.0"]\
+          ["@azure/msal-common", "npm:16.18.0"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@azure/msal-node", [\
-      ["npm:7.2.3", {\
-        "packageLocation": "./.yarn/cache/@azure-msal-node-npm-7.2.3-336cf5f718-21ed484753.zip/node_modules/@azure/msal-node/",\
+      ["npm:7.2.4", {\
+        "packageLocation": "./.yarn/cache/@azure-msal-node-npm-7.2.4-d9879ee0c9-11bf2ddaa6.zip/node_modules/@azure/msal-node/",\
         "packageDependencies": [\
-          ["@azure/msal-common", "npm:16.17.0"],\
-          ["@azure/msal-node", "npm:7.2.3"],\
+          ["@azure/msal-common", "npm:16.18.0"],\
+          ["@azure/msal-node", "npm:7.2.4"],\
           ["jsonwebtoken", "npm:9.0.3"]\
         ],\
         "linkType": "HARD"\
@@ -1700,7 +1700,7 @@ const RAW_RUNTIME_STATE =
           ["@axe-core/playwright", "virtual:c3e0bafeac5f89dab10f1747596d1b95cea736151fd5b8f109e8dfcdde171be2dcd360a6f26a29bcfe98f3e39568bb09049cdd985956059c3b51827847073a0f#npm:4.13.0"],\
           ["@eslint/js", "npm:9.39.5"],\
           ["@hmcts/playwright-common", "virtual:4988fc10d27710cdb3e57dc0e556fd1d3b78e0a4d35d5725b1ddaa965a40cf5f6ea242a6d7b282a5264da04a4e9f3a153d26f33d87257cd2a848cb2105ced64c#npm:1.1.7"],\
-          ["@playwright/test", "npm:1.65.1"],\
+          ["@playwright/test", "npm:1.65.2"],\
           ["@types/playwright-core", null],\
           ["@types/playwright__test", null],\
           ["@typescript-eslint/eslint-plugin", "virtual:c3e0bafeac5f89dab10f1747596d1b95cea736151fd5b8f109e8dfcdde171be2dcd360a6f26a29bcfe98f3e39568bb09049cdd985956059c3b51827847073a0f#npm:8.71.2"],\
@@ -4253,11 +4253,11 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@playwright/test", [\
-      ["npm:1.65.1", {\
-        "packageLocation": "./.yarn/cache/@playwright-test-npm-1.65.1-2b8142ceeb-07ed24cf24.zip/node_modules/@playwright/test/",\
+      ["npm:1.65.2", {\
+        "packageLocation": "./.yarn/cache/@playwright-test-npm-1.65.2-9da8ed41f0-11cdf6ae40.zip/node_modules/@playwright/test/",\
         "packageDependencies": [\
-          ["@playwright/test", "npm:1.65.1"],\
-          ["playwright", "npm:1.65.1"]\
+          ["@playwright/test", "npm:1.65.2"],\
+          ["playwright", "npm:1.65.2"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -12373,20 +12373,20 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["playwright", [\
-      ["npm:1.65.1", {\
-        "packageLocation": "./.yarn/cache/playwright-npm-1.65.1-f28d507e10-41ffd721fe.zip/node_modules/playwright/",\
+      ["npm:1.65.2", {\
+        "packageLocation": "./.yarn/cache/playwright-npm-1.65.2-e62f637ba3-b688daed23.zip/node_modules/playwright/",\
         "packageDependencies": [\
-          ["playwright", "npm:1.65.1"],\
-          ["playwright-core", "npm:1.65.1"]\
+          ["playwright", "npm:1.65.2"],\
+          ["playwright-core", "npm:1.65.2"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["playwright-core", [\
-      ["npm:1.65.1", {\
-        "packageLocation": "./.yarn/cache/playwright-core-npm-1.65.1-35ccab6a3a-aa79963cd7.zip/node_modules/playwright-core/",\
+      ["npm:1.65.2", {\
+        "packageLocation": "./.yarn/cache/playwright-core-npm-1.65.2-91f3a24914-e48bdde4e2.zip/node_modules/playwright-core/",\
         "packageDependencies": [\
-          ["playwright-core", "npm:1.65.1"]\
+          ["playwright-core", "npm:1.65.2"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -12567,7 +12567,7 @@ const RAW_RUNTIME_STATE =
           ["@hmcts/properties-volume", "npm:1.4.1"],\
           ["@launchdarkly/node-server-sdk", "npm:9.17.1"],\
           ["@parcel/watcher", "npm:2.6.0"],\
-          ["@playwright/test", "npm:1.65.1"],\
+          ["@playwright/test", "npm:1.65.2"],\
           ["@stryker-mutator/core", "npm:10.1.1"],\
           ["@stryker-mutator/mocha-runner", "virtual:4988fc10d27710cdb3e57dc0e556fd1d3b78e0a4d35d5725b1ddaa965a40cf5f6ea242a6d7b282a5264da04a4e9f3a153d26f33d87257cd2a848cb2105ced64c#npm:10.1.1"],\
           ["ajv", "npm:8.20.0"],\
@@ -12610,7 +12610,7 @@ const RAW_RUNTIME_STATE =
           ["nunjucks", "virtual:4988fc10d27710cdb3e57dc0e556fd1d3b78e0a4d35d5725b1ddaa965a40cf5f6ea242a6d7b282a5264da04a4e9f3a153d26f33d87257cd2a848cb2105ced64c#npm:3.2.4"],\
           ["pa11y", "npm:10.0.0"],\
           ["permissions-policy", "npm:0.6.0"],\
-          ["playwright", "npm:1.65.1"],\
+          ["playwright", "npm:1.65.2"],\
           ["protected-characteristics-frontend", "workspace:."],\
           ["proxyquire", "npm:2.1.3"],\
           ["require-directory", "npm:2.1.1"],\
