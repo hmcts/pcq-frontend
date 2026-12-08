@@ -4771,8 +4771,8 @@ __metadata:
   linkType: hard
 
 "codeceptjs@npm:^4.0.0":
-  version: 4.2.6
-  resolution: "codeceptjs@npm:4.2.6"
+  version: 4.2.9
+  resolution: "codeceptjs@npm:4.2.9"
   dependencies:
     "@codeceptjs/configure": "npm:^4.0.0-beta.4"
     "@codeceptjs/helper": "npm:2.0.4"
@@ -4790,7 +4790,7 @@ __metadata:
     cheerio: "npm:^1.0.0"
     chokidar: "npm:^5.0.0"
     commander: "npm:15.0.0"
-    cross-spawn: "npm:7.0.6"
+    cross-spawn: "npm:7.1.2"
     css-to-xpath: "npm:0.1.0"
     csstoxpath: "npm:1.6.0"
     envinfo: "npm:7.21.0"
@@ -4830,7 +4830,7 @@ __metadata:
     codeceptjs: bin/codecept.js
     codeceptjs-mcp: bin/mcp-server.js
     codeceptq: bin/codeceptq.js
-  checksum: 10/eb8a0af023acb70d7a598e3d51998edc5ea66b64adbab30732306d49670a5ab920bc509fc7c827919d742bad763b525abd1cd2ba1906a5bfe540b45b3601112d
+  checksum: 10/c9bfe4dce0a10f4079744288e7ed704ee2637e201979107407ddaa1058f0bc7726c11241f72da7c85555708a1e26f1ec05e0cd012a3c5df2ad939ce6aec4a563
   languageName: node
   linkType: hard
 
@@ -5138,7 +5138,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"cross-spawn@npm:7.0.6, cross-spawn@npm:^7.0.5, cross-spawn@npm:^7.0.6":
+"cross-spawn@npm:7.1.2":
+  version: 7.1.2
+  resolution: "cross-spawn@npm:7.1.2"
+  dependencies:
+    path-key: "npm:^3.1.0"
+    shebang-command: "npm:^2.0.0"
+    which: "npm:^2.0.1"
+  checksum: 10/04a29c96a6d2323485bc227bce1449be989bc574d53574f6edf49996b06d701c89aee8ddff58190aea30c127368e70cad11a0f1ee24f71a9debe243a354c0341
+  languageName: node
+  linkType: hard
+
+"cross-spawn@npm:^7.0.5, cross-spawn@npm:^7.0.6":
   version: 7.0.6
   resolution: "cross-spawn@npm:7.0.6"
   dependencies:
@@ -7893,24 +7904,24 @@ __metadata:
   linkType: hard
 
 "js-yaml@npm:^4.0.0, js-yaml@npm:^4.1.0, js-yaml@npm:^4.1.1, js-yaml@npm:^4.3.2":
-  version: 4.3.2
-  resolution: "js-yaml@npm:4.3.2"
+  version: 4.3.3
+  resolution: "js-yaml@npm:4.3.3"
   dependencies:
     argparse: "npm:^2.0.1"
   bin:
     js-yaml: bin/js-yaml.js
-  checksum: 10/05c44b9c73e4901d92703b155e76518df64bf01ac62e4c036b47de4b391e19b72e32656e8954d51b436307f08cc9d0c0d4ec617d061cf2f65fffee9f3114bee7
+  checksum: 10/9ca248ec6f9ca5045a0bf5700945c317cc51c29d0a50fafa87ea2090603ca7203c08a7dfa625d78253d84aec3b5b6702ad1d3eea80a2442a75826c8405f2d150
   languageName: node
   linkType: hard
 
 "js-yaml@npm:^5.0.0":
-  version: 5.5.0
-  resolution: "js-yaml@npm:5.5.0"
+  version: 5.5.1
+  resolution: "js-yaml@npm:5.5.1"
   dependencies:
     argparse: "npm:^3.0.3"
   bin:
     js-yaml: bin/js-yaml.mjs
-  checksum: 10/c01359a4fe69a1c032e9e57d7387a1cbdfbbd45bc69924885a3c9a9a020e066627dc125f7b46f7b929186b5a65471ae5fa478d3f773e35f7ccdf57d32fcf369f
+  checksum: 10/8fda01150e575cc969d5243c17bbfcc09ed3b74e6460b81f76a31859e76ff9ff120641390d3f5ccf99d29816488345704d5884351f14c4259838fb4ae2ccca89
   languageName: node
   linkType: hard
 
@@ -8171,19 +8182,19 @@ __metadata:
   languageName: node
   linkType: hard
 
-"lockgraph@npm:^0.9.0":
-  version: 0.9.0
-  resolution: "lockgraph@npm:0.9.0"
+"lockgraph@npm:^0.9.2":
+  version: 0.9.2
+  resolution: "lockgraph@npm:0.9.2"
   dependencies:
     node-fetch-native: "npm:^1.6.7"
-    pako: "npm:^3.0.1"
-    semver: "npm:^7.8.5"
+    pako: "npm:^3.0.3"
+    semver: "npm:^7.8.6"
   peerDependencies:
     "@yarnpkg/libzip": ">=3.0.0"
   peerDependenciesMeta:
     "@yarnpkg/libzip":
       optional: true
-  checksum: 10/cff972bbb1d29cbe2efecef21de7e1ac4cc1b05b4539ba104e79d0b6797d0df1b81b83a1a403da72660d9a6783c943ae45418907c97bb90dc7598e0ce2a2ddd6
+  checksum: 10/9e9e648054c7146d85792f001cf0d13014467ea5c8f0467321cfbeb08f9b43605290b93531910bd9f59795670f2f3d69af23649af0e5d345c2abcf898fcb6d60
   languageName: node
   linkType: hard
 
@@ -9333,10 +9344,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"pako@npm:^3.0.1":
-  version: 3.0.2
-  resolution: "pako@npm:3.0.2"
-  checksum: 10/907cc3d7196724329065ee71a6ba482a14710e8db028f203b54398079bd1d4ae02e84edebc6f0cb270c85e172c108ec7d26d87efc8750d20378b28e719e69a12
+"pako@npm:^3.0.3":
+  version: 3.0.3
+  resolution: "pako@npm:3.0.3"
+  checksum: 10/7d9182f7cfb9dc66d24a7d8492ddb6c4cc3fb5cb5da2e9c0d7f5ba6cd68c941230f93d4f2cc93dfe289d72525b3f9a9814bb7119861707ad2bd07019faf4f4f0
   languageName: node
   linkType: hard
 
@@ -10343,7 +10354,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"semver@npm:7.8.6":
+"semver@npm:7.8.6, semver@npm:^7.8.6":
   version: 7.8.6
   resolution: "semver@npm:7.8.6"
   bin:
@@ -10381,9 +10392,9 @@ __metadata:
   linkType: hard
 
 "serialize-javascript@npm:^7.0.3":
-  version: 7.1.4
-  resolution: "serialize-javascript@npm:7.1.4"
-  checksum: 10/d6f5963177cdf6c8684197bd996130c3296c77a5b1d49647f8e96b02d93b9f6fd15f2c4ff8bdc5890cb8c7f731b0c792e34ec512b72b4af2a459b1b6da3e40af
+  version: 7.1.5
+  resolution: "serialize-javascript@npm:7.1.5"
+  checksum: 10/c5e0cbecfa5ca1f39d73ff8ab756dfc038cbcc852bf78667564883003bffd16b1d034637a8ee3aed3e8d5aa56cae55ee0a52d95eb427adb8fea104c1f6638fd1
   languageName: node
   linkType: hard
 
@@ -12052,18 +12063,18 @@ __metadata:
   linkType: hard
 
 "yarn-audit-fix@npm:^11.0.0":
-  version: 11.1.0
-  resolution: "yarn-audit-fix@npm:11.1.0"
+  version: 11.1.1
+  resolution: "yarn-audit-fix@npm:11.1.1"
   dependencies:
     "@types/semver": "npm:^7.8.0"
     "@yarnpkg/libzip": "npm:^3.2.2"
     fast-glob: "npm:^3.3.3"
-    lockgraph: "npm:^0.9.0"
+    lockgraph: "npm:^0.9.2"
     minimist: "npm:^1.2.8"
     semver: "npm:^7.8.5"
   bin:
     yarn-audit-fix: target/esm/cli.mjs
-  checksum: 10/0e9dfbaa0d1860ac0d5f23f704255d999a8f87aad6621ee531916d35fdf94511cf78c088ea265ca85ef929328d702383519c32e3fe0b186f1c13b4bbd7c3034e
+  checksum: 10/2c4296151d54d451f0a4f3dabb7e0288ba85531fd24081660ae014ee391bc3a347e21d01b12e359cb2293a369502cb4cd5118ded5f7b0d657cd42242b77fc064
   languageName: node
   linkType: hard
 
