@@ -35,7 +35,7 @@ auth:
 services:
   pcqBackend:
     enabled: 'true'
-    url: 'http://localhost:4550'
+    url: 'https://pcq-backend-pr-1878.preview.platform.hmcts.net'
     port: 4550
     paths:
       forms: '/pcq/backend/submitAnswers'
