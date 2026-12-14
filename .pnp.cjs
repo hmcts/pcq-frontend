@@ -85,7 +85,7 @@ const RAW_RUNTIME_STATE =
           ["require-directory", "npm:2.1.1"],\
           ["rewire", "npm:9.0.1"],\
           ["sanitize-html", "npm:2.18.2"],\
-          ["sass", "npm:1.108.2"],\
+          ["sass", "npm:1.109.0"],\
           ["serve-favicon", "npm:2.5.1"],\
           ["sinon", "npm:22.1.0"],\
           ["sinon-chai", "virtual:4988fc10d27710cdb3e57dc0e556fd1d3b78e0a4d35d5725b1ddaa965a40cf5f6ea242a6d7b282a5264da04a4e9f3a153d26f33d87257cd2a848cb2105ced64c#npm:3.7.0"],\
@@ -12425,7 +12425,7 @@ const RAW_RUNTIME_STATE =
           ["require-directory", "npm:2.1.1"],\
           ["rewire", "npm:9.0.1"],\
           ["sanitize-html", "npm:2.18.2"],\
-          ["sass", "npm:1.108.2"],\
+          ["sass", "npm:1.109.0"],\
           ["serve-favicon", "npm:2.5.1"],\
           ["sinon", "npm:22.1.0"],\
           ["sinon-chai", "virtual:4988fc10d27710cdb3e57dc0e556fd1d3b78e0a4d35d5725b1ddaa965a40cf5f6ea242a6d7b282a5264da04a4e9f3a153d26f33d87257cd2a848cb2105ced64c#npm:3.7.0"],\
@@ -12993,13 +12993,13 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["sass", [\
-      ["npm:1.108.2", {\
-        "packageLocation": "./.yarn/cache/sass-npm-1.108.2-5fa8c6c24d-44df98c784.zip/node_modules/sass/",\
+      ["npm:1.109.0", {\
+        "packageLocation": "./.yarn/cache/sass-npm-1.109.0-8c5338bee5-7ad04d771f.zip/node_modules/sass/",\
         "packageDependencies": [\
           ["@parcel/watcher", "npm:2.6.0"],\
           ["chokidar", "npm:5.0.0"],\
           ["immutable", "npm:5.1.9"],\
-          ["sass", "npm:1.108.2"],\
+          ["sass", "npm:1.109.0"],\
           ["source-map-js", "npm:1.2.2"]\
         ],\
         "linkType": "HARD"\
