@@ -123,7 +123,7 @@
     "@opentelemetry/sdk-node": "^0.223.0",
     "@azure/msal-node": "7.2.4",
     "@opentelemetry/instrumentation-http": "^0.222.0",
-    "tar": "npm:8.1.0"
+    "tar": "^8.1.0"
   },
   "packageManager": "yarn@4.18.1"
 }
