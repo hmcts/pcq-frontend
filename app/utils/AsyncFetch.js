@@ -50,8 +50,9 @@ class AsyncFetch {
             this.logBody(body);
             throw new Error(response.statusText);
         } catch (err) {
-            const requestContext = `${asyncReq ? ` ${asyncReq.method}` : ''}${response ? ` HTTP ${response.status}` : ''}`;
-            log.error(`AsyncFetch failed${requestContext}: ${err}`);
+            const method = asyncReq ? ` ${asyncReq.method}` : '';
+            const status = response ? ` HTTP ${response.status}` : '';
+            log.error(`AsyncFetch failed${method}${status}: ${err}`);
             throw err;
         }
     }
