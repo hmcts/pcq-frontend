@@ -22,12 +22,14 @@ class AsyncFetch {
 
     async fetch(url, fetchOptions, parseBody) {
         if (!this.isHealthEndpoint(url)) {
-            log.info('Calling external service');
+            log.info(`Calling url ${url}`);
         }
 
+        let asyncReq;
+        let response;
         try {
-            const asyncReq = this.buildRequest(url, fetchOptions);
-            const response = await fetch(asyncReq, this.retryOptions());
+            asyncReq = this.buildRequest(url, fetchOptions);
+            response = await fetch(asyncReq, this.retryOptions());
 
             if (!this.isHealthEndpoint(url)) {
                 log.info(`Status: ${response.status}`);
@@ -37,19 +39,19 @@ class AsyncFetch {
                 return await parseBody(response);
             }
 
+            log.error(`HTTP ${response.status}: ${response.statusText}`);
             if (response.status === 400) {
-                log.error(response.statusText);
                 const body = await parseBody(response);
                 this.logBody(body);
                 return body;
             }
 
-            log.error(response.statusText);
             const body = await parseBody(response);
             this.logBody(body);
             throw new Error(response.statusText);
         } catch (err) {
-            log.error(`Error${err}`);
+            const requestContext = `${asyncReq ? ` ${asyncReq.method}` : ''}${response ? ` HTTP ${response.status}` : ''}`;
+            log.error(`AsyncFetch failed${requestContext}: ${err}`);
             throw err;
         }
     }

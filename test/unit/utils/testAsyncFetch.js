@@ -1,6 +1,7 @@
 import chai from 'chai';
 import nock from 'nock';
 import rewire from 'rewire';
+import sinon from 'sinon';
 import AsyncFetch from 'app/utils/AsyncFetch.js';
 
 const { expect } = chai;
@@ -79,5 +80,53 @@ describe('AsyncFetch', () => {
         const err = testAsyncFetch.logBody('non json');
         expect(err.message).to.equal('Force error');
         revert();
+    });
+
+    it('logs the status code for a 400 response while returning its body', async () => {
+        const RewiredAsyncFetch = rewire('app/utils/AsyncFetch');
+        const log = {info: sinon.spy(), error: sinon.spy()};
+        RewiredAsyncFetch.__set__('log', log);
+        nock(testUrl).get('/').reply(400, {message: 'invalid'});
+
+        const body = await new RewiredAsyncFetch().fetch(testUrl, {}, res => res.json());
+
+        expect(body).to.deep.equal({message: 'invalid'});
+        expect(log.error.calledWith('HTTP 400: Bad Request')).to.equal(true);
+    });
+
+    it('logs the method, status and error when response parsing fails', async () => {
+        const RewiredAsyncFetch = rewire('app/utils/AsyncFetch');
+        const log = {info: sinon.spy(), error: sinon.spy()};
+        RewiredAsyncFetch.__set__('log', log);
+        nock(testUrl).get('/').reply(502, 'not json');
+
+        try {
+            await new RewiredAsyncFetch().fetch(testUrl, {}, res => res.json());
+            expect.fail('Expected response parsing to fail');
+        } catch (err) {
+            expect(err).to.be.instanceOf(SyntaxError);
+        }
+
+        expect(log.error.firstCall.args[0]).to.equal('HTTP 502: Bad Gateway');
+        expect(log.error.lastCall.args[0]).to.contain('AsyncFetch failed GET HTTP 502: SyntaxError:');
+    });
+
+    it('logs the request method and error when fetch fails', async () => {
+        const RewiredAsyncFetch = rewire('app/utils/AsyncFetch');
+        const log = {info: sinon.spy(), error: sinon.spy()};
+        RewiredAsyncFetch.__set__('log', log);
+        const revert = RewiredAsyncFetch.__set__('fetch', sinon.stub().rejects(new Error('network failure')));
+
+        try {
+            await new RewiredAsyncFetch().fetch(testUrl, {method: 'POST'}, res => res.json());
+            expect.fail('Expected fetch to fail');
+        } catch (err) {
+            expect(err.message).to.equal('network failure');
+        } finally {
+            revert();
+        }
+
+        expect(log.error.calledOnce).to.equal(true);
+        expect(log.error.firstCall.args[0]).to.contain('AsyncFetch failed POST: Error: network failure');
     });
 });

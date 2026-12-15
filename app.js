@@ -255,7 +255,13 @@ exports.init = function (isA11yTest = false, a11yTestSession = {}, ftValue) {
 
     const csrfOptions = csrfSync({
         getTokenFromRequest: (req) => {
-          return req.body._csrf;
+          if (req.body == null) {
+              logger(req.sessionID).warn(
+                  `CSRF validation: ${req.method} request body is unavailable; ` +
+                  `Content-Type header present: ${Boolean(req.get('Content-Type'))}`
+              );
+          }
+          return req.body?._csrf;
         }, // Used to retrieve the token submitted by the user in a form
       });
 
