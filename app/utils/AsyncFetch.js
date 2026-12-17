@@ -34,21 +34,18 @@ class AsyncFetch {
             if (!this.isHealthEndpoint(url)) {
                 log.info(`Status: ${response.status}`);
             }
-
-            if (response.ok) {
-                return await parseBody(response);
-            }
-
-            log.error(`HTTP ${response.status}: ${response.statusText}`);
-            if (response.status === 400) {
-                const body = await parseBody(response);
-                this.logBody(body);
-                return body;
-            }
-
             const body = await parseBody(response);
-            this.logBody(body);
-            throw new Error(response.statusText);
+
+            if (!response.ok) {
+                log.error(`HTTP ${response.status}: ${response.statusText}`);
+                this.logBody(body);
+
+                if (response.status !== 400) {
+                    throw new Error(response.statusText);
+                }
+            }
+
+            return body;
         } catch (err) {
             const method = asyncReq ? ` ${asyncReq.method}` : '';
             const status = response ? ` HTTP ${response.status}` : '';
