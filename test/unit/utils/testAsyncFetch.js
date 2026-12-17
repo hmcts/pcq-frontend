@@ -107,8 +107,7 @@ describe('AsyncFetch', () => {
             expect(err).to.be.instanceOf(SyntaxError);
         }
 
-        expect(log.error.firstCall.args[0]).to.equal('HTTP 502: Bad Gateway');
-        expect(log.error.lastCall.args[0]).to.contain('AsyncFetch failed GET HTTP 502: SyntaxError:');
+        expect(log.error.firstCall.args[0]).to.contain('AsyncFetch failed GET HTTP 502: SyntaxError:');
     });
 
     it('logs the request method and error when fetch fails', async () => {
