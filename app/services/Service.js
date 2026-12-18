@@ -60,16 +60,12 @@ class Service {
 
     fetchJson(url, fetchOptions) {
         return asyncFetch
-            .fetch(url, fetchOptions, res => res.json())
-            .then(json => json)
-            .catch(err => err);
+            .fetch(url, fetchOptions, res => res.json());
     }
 
     fetchText(url, fetchOptions) {
         return asyncFetch
-            .fetch(url, fetchOptions, res => res.text())
-            .then(text => text)
-            .catch(err => err);
+            .fetch(url, fetchOptions, res => res.text());
     }
 
     fetchBuffer(url, fetchOptions) {
