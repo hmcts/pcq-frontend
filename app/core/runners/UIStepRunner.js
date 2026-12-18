@@ -92,8 +92,10 @@ class UIStepRunner {
                     const result = yield step.persistFormData(formdata, session.id, req);
                     if (result) {
                         session.form = Object.assign(session.form, result);
+                        req.log.info('Successfully persisted user data');
+                    } else {
+                        req.log.error('Failed to persist user data');
                     }
-                    req.log.info('Successfully persisted user data');
                 } catch (err) {
                     req.log.error('Could not persist user data', err);
                 }
