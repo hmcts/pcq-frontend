@@ -88,13 +88,16 @@ class UIStepRunner {
                 // Assign the field data to the form (omitting any fields specified to ignore)
                 Object.assign(formdata.pcqAnswers, omit(ctx, step.ignoreFieldsOnPost()));
 
-                const result = yield step.persistFormData(formdata, session.id, req);
-
-                if (result.name === 'Error') {
-                    req.log.error('Could not persist user data', result.message);
-                } else if (result) {
-                    session.form = Object.assign(session.form, result);
-                    req.log.info('Successfully persisted user data');
+                try {
+                    const result = yield step.persistFormData(formdata, session.id, req);
+                    if (result) {
+                        session.form = Object.assign(session.form, result);
+                        req.log.info('Successfully persisted user data');
+                    } else {
+                        req.log.error('Failed to persist user data');
+                    }
+                } catch (err) {
+                    req.log.error('Could not persist user data', err);
                 }
 
                 if (session.back[session.back.length - 1] !== step.constructor.getUrl()) {
