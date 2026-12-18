@@ -53,3 +53,39 @@ resource "random_password" "frontend_redis_secret" {
     rotation = var.frontend_redis_secret_rotation
   }
 }
+
+module "pcq-managed-redis" {
+  source      = "git@github.com:hmcts/terraform-module-azure-managed-redis?ref=main"
+  product     = var.product
+  location    = var.location
+  env         = var.env
+  common_tags = var.common_tags
+  component   = var.component
+
+  sku_name = var.managed_sku_name
+
+  public_network_access   = "Disabled"
+  create_private_endpoint = true
+  subnet_id               = data.azurerm_subnet.core_infra_redis_subnet.id
+  private_dns_zone_ids    = ["/subscriptions/${var.private_dns_subscription_id}/resourceGroups/core-infra-intsvc-rg/providers/Microsoft.Network/privateDnsZones/privatelink.redis.azure.net"]
+
+  access_keys_authentication_enabled = true
+}
+
+resource "azurerm_key_vault_secret" "redis_host" {
+  name         = "managed-redis-host"
+  value        = module.pcq-managed-redis.hostname
+  key_vault_id = data.azurerm_key_vault.key_vault.id
+}
+
+resource "azurerm_key_vault_secret" "redis_port" {
+  name         = "managed-redis-port"
+  value        = module.pcq-managed-redis.port
+  key_vault_id = data.azurerm_key_vault.key_vault.id
+}
+
+resource "azurerm_key_vault_secret" "managed_redis_access_key" {
+  name         = "managed-redis-access-key"
+  value        = module.pcq-managed-redis.primary_access_key
+  key_vault_id = data.azurerm_key_vault.key_vault.id
+}
