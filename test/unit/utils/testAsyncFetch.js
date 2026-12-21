@@ -1,10 +1,9 @@
-import chai from 'chai';
+import { expect } from 'chai';
 import nock from 'nock';
 import rewire from 'rewire';
 import sinon from 'sinon';
 import AsyncFetch from 'app/utils/AsyncFetch.js';
 
-const { expect } = chai;
 const asyncFetch = new AsyncFetch();
 
 describe('AsyncFetch', () => {

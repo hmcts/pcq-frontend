@@ -1,9 +1,8 @@
-import chai from 'chai';
+import { expect } from 'chai';
 import sinon from 'sinon';
 import rewire from 'rewire';
 import FeatureToggle from 'app/utils/FeatureToggle.js';
 
-const { expect } = chai;
 const RewiredFeatureToggle = rewire('app/utils/FeatureToggle');
 
 describe('FeatureToggle', () => {

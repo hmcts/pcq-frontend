@@ -1,9 +1,7 @@
-import chai from 'chai';
+import { expect } from 'chai';
 import TestStep from '../../data/steps/multipartvalidation/TestStep.js';
 import InvalidChildSteps from '../../data/steps/multipartvalidation/InvalidChildSteps.js';
 import i18next from 'i18next';
-
-const { expect } = chai;
 
 describe('MultiPartValidationStep', () => {
     const steps = {};

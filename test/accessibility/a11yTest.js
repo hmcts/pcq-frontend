@@ -1,7 +1,7 @@
 import co from 'co';
 import request from 'supertest';
 import a11y from 'test/util/a11y.js';
-import chai from 'chai';
+import { expect } from 'chai';
 import app from '../../app.js';
 import initSteps from 'app/core/initSteps.js';
 import lodash from 'lodash';
@@ -10,7 +10,6 @@ import config from 'config';
 import { fileURLToPath } from 'node:url';
 import commonContent from '../../app/resources/en/translation/common.json' with { type: 'json' };
 
-const { expect } = chai;
 const { endsWith } = lodash;
 const stepsToExclude = [];
 const steps = initSteps([fileURLToPath(new URL('../../app/steps/ui', import.meta.url))], 'en');

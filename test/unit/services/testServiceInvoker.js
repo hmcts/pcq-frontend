@@ -1,4 +1,4 @@
-import chai from 'chai';
+import { expect } from 'chai';
 import sinon from 'sinon';
 import config from 'config';
 import app from '../../../app.js';
@@ -11,7 +11,6 @@ import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import fs from 'node:fs';
 
-const { expect } = chai;
 const { setSession, registerIncomingService } = registerIncomingServiceModule;
 const invoker = rewire('app/middleware/invoker');
 const directoryPath = fileURLToPath(new URL('../../../app/journeys', import.meta.url));

@@ -1,7 +1,6 @@
-import chai from 'chai';
+import { expect } from 'chai';
 import stringUtils from 'app/components/string-utils.js';
 
-const { expect } = chai;
 const { prefixHttps } = stringUtils;
 
 

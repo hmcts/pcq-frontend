@@ -1,9 +1,8 @@
-import chai from 'chai';
+import { expect } from 'chai';
 import rewire from 'rewire';
 import defaultJourney from 'app/journeys/default.js';
 import toggledQuestions from '../../data/journeys/toggledQuestions.js';
 
-const { expect } = chai;
 const JourneyMap = rewire('app/core/JourneyMap');
 
 describe('JourneyMap.js', () => {

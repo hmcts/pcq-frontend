@@ -1,4 +1,4 @@
-import chai from 'chai';
+import { expect } from 'chai';
 import rewire from 'rewire';
 import initSteps from 'app/core/initSteps.js';
 import serviceData from './testServiceData.json' with { type: 'json' };
@@ -6,7 +6,6 @@ import path from 'node:path';
 import { readdir } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 
-const { expect } = chai;
 const JourneyMap = rewire('app/core/JourneyMap');
 const steps = initSteps([fileURLToPath(new URL('../../../app/steps/ui', import.meta.url))]);
 const StartPage = steps.StartPage;

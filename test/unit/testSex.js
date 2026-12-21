@@ -1,8 +1,7 @@
 import initSteps from 'app/core/initSteps.js';
-import chai from 'chai';
+import { expect } from 'chai';
 import { fileURLToPath } from 'node:url';
 
-const { expect } = chai;
 const steps = initSteps([fileURLToPath(new URL('../../app/steps/ui', import.meta.url))]);
 const ApplicantSex = steps.ApplicantSex;
 

@@ -1,8 +1,6 @@
-import chai from 'chai';
+import { expect } from 'chai';
 import app from '../../app.js';
 import request from 'supertest';
-
-const { expect } = chai;
 
 describe('Liveness check', () => {
     describe('/health/liveness endpoint', () => {

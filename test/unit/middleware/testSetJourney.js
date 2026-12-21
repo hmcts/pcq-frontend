@@ -1,11 +1,10 @@
-import chai from 'chai';
+import { expect } from 'chai';
 import rewire from 'rewire';
 import defaultJourney from 'app/journeys/default.js';
 import probateJourney from 'app/journeys/probate.js';
 import toggledQuestionsJourney from '../../data/journeys/toggledQuestions.js';
 import actorDefinedJourney, { withDob, withoutDob } from '../../data/journeys/actorDefinedJourneys.js';
 
-const { expect } = chai;
 const setJourney = rewire('app/middleware/setJourney');
 
 describe('setJourney', () => {

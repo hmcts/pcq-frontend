@@ -1,5 +1,5 @@
 import lodash from 'lodash';
-import chai from 'chai';
+import { expect, assert } from 'chai';
 import rewire from 'rewire';
 import config from 'config';
 import request from 'supertest';
@@ -9,7 +9,6 @@ import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
 
 const {forEach, filter, isEmpty, set, get, cloneDeep} = lodash;
-const {expect, assert} = chai;
 const require = createRequire(import.meta.url);
 const app = rewire(fileURLToPath(new URL('../../app.js', import.meta.url)));
 const steps = initSteps([fileURLToPath(new URL('../../app/steps/ui', import.meta.url))], 'en');

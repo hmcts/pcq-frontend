@@ -1,9 +1,8 @@
-import chai from 'chai';
+import { expect } from 'chai';
 import rewire from 'rewire';
 import ageCheckQuestionsJourney from '../../data/journeys/ageCheckQuestions.js';
 import toggledAndAgeCheckQuestionsJourney from '../../data/journeys/toggledAndAgeCheckQuestions.js';
 
-const { expect } = chai;
 const setJourney = rewire('app/middleware/setJourney');
 
 describe('toggledAndAgeCheckQuestionsJourney', () => {

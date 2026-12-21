@@ -1,4 +1,4 @@
-import chai from 'chai';
+import { expect } from 'chai';
 import sinon from 'sinon';
 import jwt from 'jsonwebtoken';
 import config from 'config';
@@ -10,7 +10,6 @@ import registerIncomingServiceModule from 'app/middleware/registerIncomingServic
 import encryptionToken from 'app/components/encryption-token.js';
 import { fileURLToPath } from 'node:url';
 
-const { expect } = chai;
 const appPath = fileURLToPath(new URL('../../../app.js', import.meta.url));
 const { setSession, registerIncomingService } = registerIncomingServiceModule;
 const { generateToken } = encryptionToken;

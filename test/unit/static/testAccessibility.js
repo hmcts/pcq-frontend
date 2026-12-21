@@ -1,7 +1,5 @@
 import Accessibility from 'app/steps/ui/static/accessibility/index.js';
-import chai from 'chai';
-
-const { expect } = chai;
+import { expect } from 'chai';
 
 describe('Accessibility', () => {
     describe('getUrl()', () => {

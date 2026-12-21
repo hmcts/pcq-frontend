@@ -1,9 +1,8 @@
-import chai from 'chai';
+import { expect } from 'chai';
 import lodash from 'lodash';
 import config from 'config';
 import rewire from 'rewire';
 
-const { expect } = chai;
 const { cloneDeep } = lodash;
 
 const modulePath = 'app/setupSecrets';

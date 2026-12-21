@@ -1,10 +1,8 @@
-import chai from 'chai';
+import { expect } from 'chai';
 import DateStep from 'app/core/steps/DateStep.js';
 import sinon from 'sinon';
 import i18next from 'i18next';
 import schema from 'app/steps/ui/dateofbirth/schema.json' with { type: 'json' };
-
-const { expect } = chai;
 
 describe('DateStep', () => {
     const steps = {};

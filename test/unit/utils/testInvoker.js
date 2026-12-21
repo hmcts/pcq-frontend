@@ -1,8 +1,6 @@
-import chai from 'chai';
+import { expect } from 'chai';
 import rewire from 'rewire';
 import Invoker from 'app/utils/Invoker.js';
-
-const { expect } = chai;
 
 describe('Invoker', () => {
     let invoker;

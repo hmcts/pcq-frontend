@@ -1,8 +1,6 @@
-import chai from 'chai';
+import { expect } from 'chai';
 import sinon from 'sinon';
 import validateParams from 'app/middleware/validateParams.js';
-
-const { expect } = chai;
 
 describe('validateParams', () => {
     it('should redirect to \'offline\' if params are invalid', (done) => {

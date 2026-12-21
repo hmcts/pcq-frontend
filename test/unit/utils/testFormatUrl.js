@@ -1,7 +1,6 @@
-import chai from 'chai';
+import { expect } from 'chai';
 import rewire from 'rewire';
 
-const { expect } = chai;
 const FormatUrl = rewire('app/utils/FormatUrl');
 
 describe('FormatUrl.js', () => {
