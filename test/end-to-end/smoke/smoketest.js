@@ -1,6 +1,6 @@
 import {serviceEndpointUrl} from 'test/end-to-end/utils.js';
 import {generateToken} from 'app/components/encryption-token.js';
-import {v4 as uuidv4} from 'uuid';
+import { randomUUID as uuidv4 } from 'node:crypto';
 import CONF from 'config';
 /* eslint-disable no-undef */
 console.log(`Running tests against URL: ${CONF.testUrl}`);
