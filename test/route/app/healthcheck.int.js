@@ -1,9 +1,7 @@
-import chai from 'chai';
+import { expect } from 'chai';
 import app from '../../../app.js';
 import request from 'supertest';
 import commonContent from '../../../app/resources/en/translation/common.json' with { type: 'json' };
-
-const { expect } = chai;
 
 describe('healthcheck.js', () => {
     it('/health should return the correct params', (done) => {

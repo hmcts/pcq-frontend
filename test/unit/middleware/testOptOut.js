@@ -1,9 +1,7 @@
-import chai from 'chai';
+import { expect } from 'chai';
 import nock from 'nock';
 import sinon from 'sinon';
 import optOut from 'app/middleware/optOut.js';
-
-const { expect } = chai;
 
 describe('optOut', () => {
     let req = {};

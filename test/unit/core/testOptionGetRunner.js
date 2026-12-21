@@ -1,15 +1,14 @@
 import OptionGetRunner from 'app/core/runners/OptionGetRunner.js';
 import sinon from 'sinon';
-import chai from 'chai';
+import { expect, use } from 'chai';
 import sinonChai from 'sinon-chai';
 import initSteps from 'app/core/initSteps.js';
 import journey from 'app/journeys/default.js';
 import { fileURLToPath } from 'node:url';
 
-const { expect } = chai;
 const steps = initSteps([fileURLToPath(new URL('../../../app/steps/ui', import.meta.url))], 'en');
 
-chai.use(sinonChai);
+use(sinonChai);
 
 describe('OptionGetRunner', () => {
     it('Test GET redirect', () => {

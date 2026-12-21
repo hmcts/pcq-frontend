@@ -1,9 +1,7 @@
-import chai from 'chai';
+import { expect } from 'chai';
 import utils from 'app/components/utils.js';
 import sinon from 'sinon';
 import session from 'express-session';
-
-const { expect } = chai;
 
 describe('utils', () => {
 

@@ -1,10 +1,9 @@
 import initSteps from 'app/core/initSteps.js';
 import { fileURLToPath } from 'node:url';
-import chai from 'chai';
+import { expect } from 'chai';
 
 const steps = initSteps([fileURLToPath(new URL('../../app/steps/ui', import.meta.url))]);
 const ShutterPage = steps.ShutterPage;
-const { expect } = chai;
 
 describe('ShutterPage', () => {
     describe('getUrl()', () => {

@@ -1,7 +1,5 @@
 import Privacy from 'app/steps/ui/static/privacy/index.js';
-import chai from 'chai';
-
-const { expect } = chai;
+import { expect } from 'chai';
 
 describe('PrivacyPolicy', () => {
     describe('getUrl()', () => {

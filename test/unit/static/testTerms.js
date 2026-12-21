@@ -1,7 +1,5 @@
 import TermsConditions from 'app/steps/ui/static/terms/index.js';
-import chai from 'chai';
-
-const { expect } = chai;
+import { expect } from 'chai';
 
 describe('TermsConditions', () => {
     describe('getUrl()', () => {

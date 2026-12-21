@@ -1,8 +1,6 @@
 import sanitizeRequestBody from 'app/middleware/sanitizeRequestBody.js';
-import chai from 'chai';
+import { assert } from 'chai';
 import sinon from 'sinon';
-
-const { assert } = chai;
 
 describe('SanitizeRequestBody', () => {
     let req;

@@ -1,10 +1,8 @@
-import chai from 'chai';
+import { expect } from 'chai';
 import FormData from 'app/services/FormData.js';
 import co from 'co';
 import config from 'config';
 import nock from 'nock';
-
-const { expect } = chai;
 
 describe('FormDataService', () => {
     afterEach(() => {

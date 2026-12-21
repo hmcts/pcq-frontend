@@ -1,7 +1,5 @@
 import Cookies from 'app/steps/ui/static/cookies/index.js';
-import chai from 'chai';
-
-const { expect } = chai;
+import { expect } from 'chai';
 
 describe('Cookies', () => {
     describe('getUrl()', () => {

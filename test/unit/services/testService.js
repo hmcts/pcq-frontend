@@ -1,10 +1,8 @@
-import chai from 'chai';
+import { expect } from 'chai';
 import nock from 'nock';
 import Service from 'app/services/Service.js';
 import sinon from 'sinon';
 import winston from 'winston';
-
-const { expect } = chai;
 
 describe('Service', () => {
     describe('get()', () => {

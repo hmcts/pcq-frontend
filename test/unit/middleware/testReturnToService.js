@@ -1,9 +1,7 @@
-import chai from 'chai';
+import { expect } from 'chai';
 import nock from 'nock';
 import sinon from 'sinon';
 import returnToService from 'app/middleware/returnToService.js';
-
-const { expect } = chai;
 
 describe('returnToService', () => {
     let req = {};

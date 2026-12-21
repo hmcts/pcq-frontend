@@ -1,11 +1,10 @@
-import chai from 'chai';
+import { expect } from 'chai';
 import config from 'config';
 import rewire from 'rewire';
 import sinon from 'sinon';
 import request from 'supertest';
 import { fileURLToPath } from 'node:url';
 
-const { expect } = chai;
 const appPath = fileURLToPath(new URL('../../app.js', import.meta.url));
 
 describe('CSRF protection', () => {

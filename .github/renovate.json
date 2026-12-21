@@ -6,10 +6,6 @@
   ],
   "packageRules": [
   {
-    "matchPackageNames": ["chai"],
-    "allowedVersions": "<5.0.0"
-  },
-  {
     "matchPackageNames": ["supertest"],
     "allowedVersions": "7.3.0"
   },

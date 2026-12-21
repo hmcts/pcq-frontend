@@ -1,7 +1,5 @@
-import chai from 'chai';
+import { expect } from 'chai';
 import FieldError from 'app/components/error.js';
-
-const { expect } = chai;
 
 describe('error', () => {
     describe('generateErrors() core branches', () => {

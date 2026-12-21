@@ -1,7 +1,5 @@
-import chai from 'chai';
+import { expect } from 'chai';
 import LaunchDarkly from 'app/components/launch-darkly.js';
-
-const { expect } = chai;
 
 describe('LaunchDarkly', () => {
     before(() => new LaunchDarkly().close());

@@ -1,9 +1,8 @@
-import chai from 'chai';
+import { expect } from 'chai';
 import sinon from 'sinon';
 import rewire from 'rewire';
 import encryptionToken from 'app/components/encryption-token.js';
 
-const { expect } = chai;
 const { verifyToken } = encryptionToken;
 
 describe('VerifyToken', () => {
