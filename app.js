@@ -23,7 +23,7 @@ const {csrfSync, csrfSyncOptions} = require('csrf-sync');
 const healthcheck = require(`${__dirname}/app/healthcheck`);
 const fs = require('fs');
 const https = require('https');
-const {v4: uuidv4} = require('uuid');
+const {randomUUID: uuidv4} = require('node:crypto');
 const uuid = uuidv4();
 const sanitizeRequestBody = require('app/middleware/sanitizeRequestBody');
 const isEmpty = require('lodash').isEmpty;
@@ -35,7 +35,7 @@ exports.init = function (isA11yTest = false, a11yTestSession = {}, ftValue) {
     const port = config.app.port;
     const releaseVersion = packageJson.version;
     const useHttps = config.app.useHttps.toLowerCase();
-    const govUkFrontendPath = path.resolve(require.resolve('govuk-frontend'), '../../'); 
+    const govUkFrontendPath = path.resolve(require.resolve('govuk-frontend'), '../../');
 
     // Application settings
     app.set('view engine', 'html');
@@ -148,11 +148,11 @@ exports.init = function (isA11yTest = false, a11yTestSession = {}, ftValue) {
                 'https://*.test.gov.uk',
                 'https://*.apps.hmcts.net'
             ]
-            
+
         },
         useDefaults: false
     }));
- 
+
 
     app.use((req, res, next) => {
         res.setHeader('Cache-Control', 'no-store, no-cache, must-revalidate, proxy-revalidate');

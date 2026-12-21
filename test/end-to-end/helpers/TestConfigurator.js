@@ -1,6 +1,6 @@
 import CONF from 'config';
 import testConfig from 'test/config.mjs';
-import {v4 as uuidv4} from 'uuid';
+import { randomUUID as uuidv4 } from 'node:crypto';
 import chai from 'chai';
 const {assert} = chai;
 
