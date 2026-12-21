@@ -1,7 +1,7 @@
 {
   "name": "protected-characteristics-frontend",
   "description": "Protected Characteristics web app",
-  "version": "1.2.335",
+  "version": "1.2.336",
   "license": "MIT",
   "engines": {
     "node": ">=24.0.0"
@@ -55,7 +55,7 @@
     "co": "^4.6.0",
     "compression": "^1.8.1",
     "config": "^4.0.0",
-    "connect-redis": "^7.1.1",
+    "connect-redis": "^10.0.0",
     "cookie-parser": "^1.4.4",
     "csrf-sync": "^4.0.3",
     "express": "^5.0.0",
@@ -64,13 +64,13 @@
     "govuk-frontend": "^5.4.0",
     "helmet": "^8.0.0",
     "i18next": "^26.0.0",
-    "ioredis": "^6.0.0",
     "js-yaml": "^5.0.0",
     "jsonwebtoken": "^9.0.2",
     "lodash": "^4.17.21",
     "moment": "^2.29.4",
     "node-emoji": "^2.1.0",
     "nunjucks": "^3.2.4",
+    "redis": "^5.8.2",
     "require-directory": "^2.1.1",
     "sanitize-html": "^2.14.0",
     "sass": "^1.80.3",

@@ -1575,13 +1575,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@ioredis/commands@npm:2.4.0":
-  version: 2.4.0
-  resolution: "@ioredis/commands@npm:2.4.0"
-  checksum: 10/b9454a5d32fd1fc80025bd30981cb34f6c4fbdb5d404dc28b36466e1fbfada188233c5f065a12a54a39972a6ed1e22355e947e68e64f2033da915463fedae4db
-  languageName: node
-  linkType: hard
-
 "@isaacs/cliui@npm:^8.0.2":
   version: 8.0.2
   resolution: "@isaacs/cliui@npm:8.0.2"
@@ -2905,6 +2898,59 @@ __metadata:
   bin:
     browsers: lib/main-cli.js
   checksum: 10/fb11420cf187c0159303e31343f137fb5c1b87d82312b7500dfa1366f88ab236607f9c2016841e79e45cc5649a4f4369930d6322dfc3f240e2d166079d5d41f2
+  languageName: node
+  linkType: hard
+
+"@redis/bloom@npm:5.12.5":
+  version: 5.12.5
+  resolution: "@redis/bloom@npm:5.12.5"
+  peerDependencies:
+    "@redis/client": ^5.12.5
+  checksum: 10/dbcd0d6f87b8402cdef59376b7766176695a2c6a94456ed1e85aa035ed8b390db37d125c6a0dcdf7b14446cc554f6e6612a65340c3e3b41a939ff3ce6375c793
+  languageName: node
+  linkType: hard
+
+"@redis/client@npm:5.12.5":
+  version: 5.12.5
+  resolution: "@redis/client@npm:5.12.5"
+  dependencies:
+    cluster-key-slot: "npm:1.1.2"
+  peerDependencies:
+    "@node-rs/xxhash": ^1.1.0
+    "@opentelemetry/api": ">=1 <2"
+  peerDependenciesMeta:
+    "@node-rs/xxhash":
+      optional: true
+    "@opentelemetry/api":
+      optional: true
+  checksum: 10/ea39601d0b45a3b5987b1a97aa63994ebaf3927870c2cca1cdc4d63c40953e086b28174fe432f51c1d97ee631ebf412d46a6fa7ddc1edba19a0fe861cea2239c
+  languageName: node
+  linkType: hard
+
+"@redis/json@npm:5.12.5":
+  version: 5.12.5
+  resolution: "@redis/json@npm:5.12.5"
+  peerDependencies:
+    "@redis/client": ^5.12.5
+  checksum: 10/3cc7b397c8fb91740af81ebc035bb4776e98b51f878893024f93fd012c1979347228ce440d5abedb3c0723e775925bd6bb1079cb0d6633a663ed78e61574a56a
+  languageName: node
+  linkType: hard
+
+"@redis/search@npm:5.12.5":
+  version: 5.12.5
+  resolution: "@redis/search@npm:5.12.5"
+  peerDependencies:
+    "@redis/client": ^5.12.5
+  checksum: 10/9e5bb1d483f5f172c92fbb081e0967335cb9bf4aa8bc796e0fc8d322eb4c19b48b5bdc95a60b29a590d3e786632e96ac1e8f5e1305b6a5c3d4869cafc6ed8089
+  languageName: node
+  linkType: hard
+
+"@redis/time-series@npm:5.12.5":
+  version: 5.12.5
+  resolution: "@redis/time-series@npm:5.12.5"
+  peerDependencies:
+    "@redis/client": ^5.12.5
+  checksum: 10/aae2c2ea27f0a953570e60e570a35d1169f7dbe01a51b6aa2195e21d7aafa0e89839a29a1069e097cb71642ef7c6330cf74f5d3a725defac88598ac91da7304f
   languageName: node
   linkType: hard
 
@@ -4747,6 +4793,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"cluster-key-slot@npm:1.1.2":
+  version: 1.1.2
+  resolution: "cluster-key-slot@npm:1.1.2"
+  checksum: 10/516ed8b5e1a14d9c3a9c96c72ef6de2d70dfcdbaa0ec3a90bc7b9216c5457e39c09a5775750c272369070308542e671146120153062ab5f2f481bed5de2c925f
+  languageName: node
+  linkType: hard
+
 "co@npm:^4.6.0":
   version: 4.6.0
   resolution: "co@npm:4.6.0"
@@ -5023,12 +5076,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"connect-redis@npm:^7.1.1":
-  version: 7.1.1
-  resolution: "connect-redis@npm:7.1.1"
+"connect-redis@npm:^10.0.0":
+  version: 10.0.0
+  resolution: "connect-redis@npm:10.0.0"
   peerDependencies:
     express-session: ">=1"
-  checksum: 10/1a0801356783c977c6467eea5bee1e91690c7ca62b6b699cf6de0aedbeb0e481eeacc32f372eda6530bdf3867259b7230bc00cf13b295abe9349aaa50fe0c8fb
+    redis: ">=5"
+  checksum: 10/6263130357f9fb29e612e181137bce3493d7a57a2f25481cb737d62020401007d934da99e4ccdded7b4401ba8431d5df38a9abd4356342d498afc704b12c0991
   languageName: node
   linkType: hard
 
@@ -5276,7 +5330,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"debug@npm:4, debug@npm:4.4.3, debug@npm:^4, debug@npm:^4.3.1, debug@npm:^4.3.2, debug@npm:^4.3.4, debug@npm:^4.3.5, debug@npm:^4.3.7, debug@npm:^4.4.0, debug@npm:^4.4.1, debug@npm:^4.4.3":
+"debug@npm:4, debug@npm:^4, debug@npm:^4.3.1, debug@npm:^4.3.2, debug@npm:^4.3.4, debug@npm:^4.3.5, debug@npm:^4.3.7, debug@npm:^4.4.0, debug@npm:^4.4.1, debug@npm:^4.4.3":
   version: 4.4.3
   resolution: "debug@npm:4.4.3"
   dependencies:
@@ -5384,13 +5438,6 @@ __metadata:
   version: 1.0.0
   resolution: "delayed-stream@npm:1.0.0"
   checksum: 10/46fe6e83e2cb1d85ba50bd52803c68be9bd953282fa7096f51fc29edd5d67ff84ff753c51966061e5ba7cb5e47ef6d36a91924eddb7f3f3483b1c560f77a0020
-  languageName: node
-  linkType: hard
-
-"denque@npm:2.1.0":
-  version: 2.1.0
-  resolution: "denque@npm:2.1.0"
-  checksum: 10/8ea05321576624b90acfc1ee9208b8d1d04b425cf7573b9b4fa40a2c3ed4d4b0af5190567858f532f677ed2003d4d2b73c8130b34e3c7b8d5e88cdcfbfaa1fe7
   languageName: node
   linkType: hard
 
@@ -7281,19 +7328,6 @@ __metadata:
   version: 1.2.0
   resolution: "invisi-data@npm:1.2.0"
   checksum: 10/634ebb90ed552eaa3f50813a812af1ef4efa7a276834380aa94190d0dcaab1b0d75cb15cb1897b575fe3fa424f8bc201920898127194e17c3772cf44e0b592d3
-  languageName: node
-  linkType: hard
-
-"ioredis@npm:^6.0.0":
-  version: 6.1.1
-  resolution: "ioredis@npm:6.1.1"
-  dependencies:
-    "@ioredis/commands": "npm:2.4.0"
-    debug: "npm:4.4.3"
-    denque: "npm:2.1.0"
-    redis-errors: "npm:1.2.0"
-    standard-as-callback: "npm:2.1.0"
-  checksum: 10/a362bb6a9859da6e17523a1127445caa3609cb8cf372170e3887ac4ede00da62d3455da18a9d54443293b8b654dbc54576f4b7603630770ba7314a4090a35ec9
   languageName: node
   linkType: hard
 
@@ -9723,7 +9757,7 @@ __metadata:
     compression: "npm:^1.8.1"
     concurrently: "npm:^10.0.6"
     config: "npm:^4.0.0"
-    connect-redis: "npm:^7.1.1"
+    connect-redis: "npm:^10.0.0"
     cookie-parser: "npm:^1.4.4"
     csrf-sync: "npm:^4.0.3"
     debug: "npm:^4.3.4"
@@ -9737,7 +9771,6 @@ __metadata:
     helmet: "npm:^8.0.0"
     i18next: "npm:^26.0.0"
     immutable: "npm:5.2.1"
-    ioredis: "npm:^6.0.0"
     js-yaml: "npm:^5.0.0"
     jsonwebtoken: "npm:^9.0.2"
     lodash: "npm:^4.17.21"
@@ -9752,6 +9785,7 @@ __metadata:
     permissions-policy: "npm:^0.6.0"
     playwright: "npm:1.65.2"
     proxyquire: "npm:^2.1.3"
+    redis: "npm:^5.8.2"
     require-directory: "npm:^2.1.1"
     rewire: "npm:^9.0.0"
     sanitize-html: "npm:^2.14.0"
@@ -9979,10 +10013,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"redis-errors@npm:1.2.0":
-  version: 1.2.0
-  resolution: "redis-errors@npm:1.2.0"
-  checksum: 10/001c11f63ddd52d7c80eb4f4ede3a9433d29a458a7eea06b9154cb37c9802a218d93b7988247aa8c958d4b5d274b18354e8853c148f1096fda87c6e675cfd3ee
+"redis@npm:^5.8.2":
+  version: 5.12.5
+  resolution: "redis@npm:5.12.5"
+  dependencies:
+    "@redis/bloom": "npm:5.12.5"
+    "@redis/client": "npm:5.12.5"
+    "@redis/json": "npm:5.12.5"
+    "@redis/search": "npm:5.12.5"
+    "@redis/time-series": "npm:5.12.5"
+  checksum: 10/6a1a2b852939331ae2a256c255c6b266818bbc25c4d6f2ef784065ab93028a3fa17c1b9d3238ffa0db118cee777a72e89c3d262062fa79776ac6f8af49ee8549
   languageName: node
   linkType: hard
 
@@ -10623,13 +10663,6 @@ __metadata:
   version: 0.0.10
   resolution: "stack-trace@npm:0.0.10"
   checksum: 10/7bd633f0e9ac46e81a0b0fe6538482c1d77031959cf94478228731709db4672fbbed59176f5b9a9fd89fec656b5dae03d084ef2d1b0c4c2f5683e05f2dbb1405
-  languageName: node
-  linkType: hard
-
-"standard-as-callback@npm:2.1.0":
-  version: 2.1.0
-  resolution: "standard-as-callback@npm:2.1.0"
-  checksum: 10/88bec83ee220687c72d94fd86a98d5272c91d37ec64b66d830dbc0d79b62bfa6e47f53b71646011835fc9ce7fae62739545d13124262b53be4fbb3e2ebad551c
   languageName: node
   linkType: hard
 
