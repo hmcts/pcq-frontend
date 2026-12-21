@@ -35,7 +35,7 @@ exports.init = function (isA11yTest = false, a11yTestSession = {}, ftValue) {
     const port = config.app.port;
     const releaseVersion = packageJson.version;
     const useHttps = config.app.useHttps.toLowerCase();
-    const govUkFrontendPath = path.resolve(require.resolve('govuk-frontend'), '../../'); 
+    const govUkFrontendPath = path.resolve(require.resolve('govuk-frontend'), '../../');
 
     // Application settings
     app.set('view engine', 'html');
@@ -148,11 +148,11 @@ exports.init = function (isA11yTest = false, a11yTestSession = {}, ftValue) {
                 'https://*.test.gov.uk',
                 'https://*.apps.hmcts.net'
             ]
-            
+
         },
         useDefaults: false
     }));
- 
+
 
     app.use((req, res, next) => {
         res.setHeader('Cache-Control', 'no-store, no-cache, must-revalidate, proxy-revalidate');
@@ -220,7 +220,7 @@ exports.init = function (isA11yTest = false, a11yTestSession = {}, ftValue) {
             sameSite: config.redis.cookie.sameSite,
             secure: !isDevOrTesting ? true : config.redis.cookie.secure
         },
-        store: utils.getStore(config.redis, session)
+        store: utils.getStore(config.redis)
     }));
 
     healthcheck.setup(app);

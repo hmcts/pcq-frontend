@@ -18,46 +18,30 @@ exports.forceHttps = function (req, res, next) {
 };
 
 
-exports.getStore = (redisConfig,
-    session,
-    deps = {}   // optional dependencies
-    ) => {
-        if (redisConfig.enabled === 'true') {
-            const Redis = deps.Redis || require('ioredis');
-            const connectRedis = deps.connectRedis || require('connect-redis');
-            const RedisStore = connectRedis.default ?? connectRedis;
-
-        const redisOptions = {
-            host: redisConfig.host,
-            port: redisConfig.port
-        };
-
-        if (redisConfig.useTLS === 'true') {
-            redisOptions.password = redisConfig.password;
-            redisOptions.tls = {};
-        }
-
-        const client = new Redis(redisOptions);
-
-        // Azure Redis idle timeout workaround
-        let keepAliveInterval;
-        client.on('ready', () => {
-            if (redisConfig.keepAlive !== 'false') {
-                keepAliveInterval = setInterval(() => {
-                    client.ping().catch(() => {});
-                }, 60000); // 60s
-            }
-        });
-
-        // Clean up interval when client closes
-        client.on('end', () => {
-            if (keepAliveInterval) {
-                clearInterval(keepAliveInterval);
-            }
-        });
-
-        return new RedisStore({ client });
+// deps - optional dependencies
+exports.getStore = (redisConfig, deps = {}) => {
+    if (redisConfig.enabled !== 'true') {
+        const { MemoryStore } = require('express-session');
+        return new MemoryStore();
     }
-    const MemoryStore = require('express-session').MemoryStore;
-    return new MemoryStore();
+
+    const createClient = deps.createClient || require('redis').createClient;
+    const RedisStore = deps.RedisStore || require('connect-redis').RedisStore;
+    const options = {
+        socket: {
+            host: redisConfig.host,
+            port: Number(redisConfig.port)
+        },
+        pingInterval: redisConfig.keepAlive === 'false' ? 0: 60000
+    };
+
+    if (redisConfig.useTLS === 'true') {
+        options.socket.tls = true;
+        options.password = redisConfig.password;
+    }
+
+    const client = createClient(options);
+    client.on('error', err => logger.error(err));
+    client.connect().catch(err => logger.error(err));
+    return new RedisStore({ client });
 };

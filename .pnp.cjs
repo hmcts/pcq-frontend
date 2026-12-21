@@ -52,7 +52,7 @@ const RAW_RUNTIME_STATE =
           ["compression", "npm:1.8.2"],\
           ["concurrently", "npm:10.1.0"],\
           ["config", "npm:4.4.2"],\
-          ["connect-redis", "virtual:4988fc10d27710cdb3e57dc0e556fd1d3b78e0a4d35d5725b1ddaa965a40cf5f6ea242a6d7b282a5264da04a4e9f3a153d26f33d87257cd2a848cb2105ced64c#npm:7.1.1"],\
+          ["connect-redis", "virtual:4988fc10d27710cdb3e57dc0e556fd1d3b78e0a4d35d5725b1ddaa965a40cf5f6ea242a6d7b282a5264da04a4e9f3a153d26f33d87257cd2a848cb2105ced64c#npm:10.0.0"],\
           ["cookie-parser", "npm:1.4.7"],\
           ["csrf-sync", "npm:4.2.1"],\
           ["debug", "virtual:643ed7cc338bcf145a82d8b05b3bef6bcf150ca545df386225596f10ce53cc90b88b3ca83e348ade1ccea5f3f8e76c92d2f0e2ba544da60d40aff9921c56872d#npm:4.4.3"],\
@@ -66,7 +66,6 @@ const RAW_RUNTIME_STATE =
           ["helmet", "npm:8.3.1"],\
           ["i18next", "virtual:4988fc10d27710cdb3e57dc0e556fd1d3b78e0a4d35d5725b1ddaa965a40cf5f6ea242a6d7b282a5264da04a4e9f3a153d26f33d87257cd2a848cb2105ced64c#npm:26.7.2"],\
           ["immutable", "npm:5.2.1"],\
-          ["ioredis", "npm:6.1.1"],\
           ["js-yaml", "npm:5.5.1"],\
           ["jsonwebtoken", "npm:9.0.3"],\
           ["lodash", "npm:4.18.1"],\
@@ -82,6 +81,7 @@ const RAW_RUNTIME_STATE =
           ["playwright", "npm:1.65.2"],\
           ["protected-characteristics-frontend", "workspace:."],\
           ["proxyquire", "npm:2.1.3"],\
+          ["redis", "npm:5.12.5"],\
           ["require-directory", "npm:2.1.1"],\
           ["rewire", "npm:9.0.1"],\
           ["sanitize-html", "npm:2.18.2"],\
@@ -2182,15 +2182,6 @@ const RAW_RUNTIME_STATE =
         "linkType": "HARD"\
       }]\
     ]],\
-    ["@ioredis/commands", [\
-      ["npm:2.4.0", {\
-        "packageLocation": "./.yarn/cache/@ioredis-commands-npm-2.4.0-468158d32a-b9454a5d32.zip/node_modules/@ioredis/commands/",\
-        "packageDependencies": [\
-          ["@ioredis/commands", "npm:2.4.0"]\
-        ],\
-        "linkType": "HARD"\
-      }]\
-    ]],\
     ["@isaacs/cliui", [\
       ["npm:8.0.2", {\
         "packageLocation": "./.yarn/cache/@isaacs-cliui-npm-8.0.2-f4364666d5-e9ed5fd27c.zip/node_modules/@isaacs/cliui/",\
@@ -4282,6 +4273,121 @@ const RAW_RUNTIME_STATE =
           "@types/yauzl",\
           "proxy-agent",\
           "yauzl"\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["@redis/bloom", [\
+      ["npm:5.12.5", {\
+        "packageLocation": "./.yarn/cache/@redis-bloom-npm-5.12.5-263a15f8f3-dbcd0d6f87.zip/node_modules/@redis/bloom/",\
+        "packageDependencies": [\
+          ["@redis/bloom", "npm:5.12.5"]\
+        ],\
+        "linkType": "SOFT"\
+      }],\
+      ["virtual:dcc3a7e4f9110b18e1a1f080d338e0fdac5503fadd1749ff43757d9367fc9334dafdd28cea475f4889726b01828d8aca52ddc54edea09ffc5cd007e80ef05e58#npm:5.12.5", {\
+        "packageLocation": "./.yarn/__virtual__/@redis-bloom-virtual-dbd34111ad/0/cache/@redis-bloom-npm-5.12.5-263a15f8f3-dbcd0d6f87.zip/node_modules/@redis/bloom/",\
+        "packageDependencies": [\
+          ["@redis/bloom", "virtual:dcc3a7e4f9110b18e1a1f080d338e0fdac5503fadd1749ff43757d9367fc9334dafdd28cea475f4889726b01828d8aca52ddc54edea09ffc5cd007e80ef05e58#npm:5.12.5"],\
+          ["@redis/client", "virtual:dcc3a7e4f9110b18e1a1f080d338e0fdac5503fadd1749ff43757d9367fc9334dafdd28cea475f4889726b01828d8aca52ddc54edea09ffc5cd007e80ef05e58#npm:5.12.5"],\
+          ["@types/redis__client", null]\
+        ],\
+        "packagePeers": [\
+          "@redis/client",\
+          "@types/redis__client"\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["@redis/client", [\
+      ["npm:5.12.5", {\
+        "packageLocation": "./.yarn/cache/@redis-client-npm-5.12.5-d1a7da5e11-ea39601d0b.zip/node_modules/@redis/client/",\
+        "packageDependencies": [\
+          ["@redis/client", "npm:5.12.5"]\
+        ],\
+        "linkType": "SOFT"\
+      }],\
+      ["virtual:dcc3a7e4f9110b18e1a1f080d338e0fdac5503fadd1749ff43757d9367fc9334dafdd28cea475f4889726b01828d8aca52ddc54edea09ffc5cd007e80ef05e58#npm:5.12.5", {\
+        "packageLocation": "./.yarn/__virtual__/@redis-client-virtual-e51788bf73/0/cache/@redis-client-npm-5.12.5-d1a7da5e11-ea39601d0b.zip/node_modules/@redis/client/",\
+        "packageDependencies": [\
+          ["@node-rs/xxhash", null],\
+          ["@opentelemetry/api", null],\
+          ["@redis/client", "virtual:dcc3a7e4f9110b18e1a1f080d338e0fdac5503fadd1749ff43757d9367fc9334dafdd28cea475f4889726b01828d8aca52ddc54edea09ffc5cd007e80ef05e58#npm:5.12.5"],\
+          ["@types/node-rs__xxhash", null],\
+          ["@types/opentelemetry__api", null],\
+          ["cluster-key-slot", "npm:1.1.2"]\
+        ],\
+        "packagePeers": [\
+          "@node-rs/xxhash",\
+          "@opentelemetry/api",\
+          "@types/node-rs__xxhash",\
+          "@types/opentelemetry__api"\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["@redis/json", [\
+      ["npm:5.12.5", {\
+        "packageLocation": "./.yarn/cache/@redis-json-npm-5.12.5-6f017df8bf-3cc7b397c8.zip/node_modules/@redis/json/",\
+        "packageDependencies": [\
+          ["@redis/json", "npm:5.12.5"]\
+        ],\
+        "linkType": "SOFT"\
+      }],\
+      ["virtual:dcc3a7e4f9110b18e1a1f080d338e0fdac5503fadd1749ff43757d9367fc9334dafdd28cea475f4889726b01828d8aca52ddc54edea09ffc5cd007e80ef05e58#npm:5.12.5", {\
+        "packageLocation": "./.yarn/__virtual__/@redis-json-virtual-a4471fb9dd/0/cache/@redis-json-npm-5.12.5-6f017df8bf-3cc7b397c8.zip/node_modules/@redis/json/",\
+        "packageDependencies": [\
+          ["@redis/client", "virtual:dcc3a7e4f9110b18e1a1f080d338e0fdac5503fadd1749ff43757d9367fc9334dafdd28cea475f4889726b01828d8aca52ddc54edea09ffc5cd007e80ef05e58#npm:5.12.5"],\
+          ["@redis/json", "virtual:dcc3a7e4f9110b18e1a1f080d338e0fdac5503fadd1749ff43757d9367fc9334dafdd28cea475f4889726b01828d8aca52ddc54edea09ffc5cd007e80ef05e58#npm:5.12.5"],\
+          ["@types/redis__client", null]\
+        ],\
+        "packagePeers": [\
+          "@redis/client",\
+          "@types/redis__client"\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["@redis/search", [\
+      ["npm:5.12.5", {\
+        "packageLocation": "./.yarn/cache/@redis-search-npm-5.12.5-6032684db8-9e5bb1d483.zip/node_modules/@redis/search/",\
+        "packageDependencies": [\
+          ["@redis/search", "npm:5.12.5"]\
+        ],\
+        "linkType": "SOFT"\
+      }],\
+      ["virtual:dcc3a7e4f9110b18e1a1f080d338e0fdac5503fadd1749ff43757d9367fc9334dafdd28cea475f4889726b01828d8aca52ddc54edea09ffc5cd007e80ef05e58#npm:5.12.5", {\
+        "packageLocation": "./.yarn/__virtual__/@redis-search-virtual-ae5bc2aff7/0/cache/@redis-search-npm-5.12.5-6032684db8-9e5bb1d483.zip/node_modules/@redis/search/",\
+        "packageDependencies": [\
+          ["@redis/client", "virtual:dcc3a7e4f9110b18e1a1f080d338e0fdac5503fadd1749ff43757d9367fc9334dafdd28cea475f4889726b01828d8aca52ddc54edea09ffc5cd007e80ef05e58#npm:5.12.5"],\
+          ["@redis/search", "virtual:dcc3a7e4f9110b18e1a1f080d338e0fdac5503fadd1749ff43757d9367fc9334dafdd28cea475f4889726b01828d8aca52ddc54edea09ffc5cd007e80ef05e58#npm:5.12.5"],\
+          ["@types/redis__client", null]\
+        ],\
+        "packagePeers": [\
+          "@redis/client",\
+          "@types/redis__client"\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["@redis/time-series", [\
+      ["npm:5.12.5", {\
+        "packageLocation": "./.yarn/cache/@redis-time-series-npm-5.12.5-d6124c4087-aae2c2ea27.zip/node_modules/@redis/time-series/",\
+        "packageDependencies": [\
+          ["@redis/time-series", "npm:5.12.5"]\
+        ],\
+        "linkType": "SOFT"\
+      }],\
+      ["virtual:dcc3a7e4f9110b18e1a1f080d338e0fdac5503fadd1749ff43757d9367fc9334dafdd28cea475f4889726b01828d8aca52ddc54edea09ffc5cd007e80ef05e58#npm:5.12.5", {\
+        "packageLocation": "./.yarn/__virtual__/@redis-time-series-virtual-f767f166b4/0/cache/@redis-time-series-npm-5.12.5-d6124c4087-aae2c2ea27.zip/node_modules/@redis/time-series/",\
+        "packageDependencies": [\
+          ["@redis/client", "virtual:dcc3a7e4f9110b18e1a1f080d338e0fdac5503fadd1749ff43757d9367fc9334dafdd28cea475f4889726b01828d8aca52ddc54edea09ffc5cd007e80ef05e58#npm:5.12.5"],\
+          ["@redis/time-series", "virtual:dcc3a7e4f9110b18e1a1f080d338e0fdac5503fadd1749ff43757d9367fc9334dafdd28cea475f4889726b01828d8aca52ddc54edea09ffc5cd007e80ef05e58#npm:5.12.5"],\
+          ["@types/redis__client", null]\
+        ],\
+        "packagePeers": [\
+          "@redis/client",\
+          "@types/redis__client"\
         ],\
         "linkType": "HARD"\
       }]\
@@ -6594,6 +6700,15 @@ const RAW_RUNTIME_STATE =
         "linkType": "HARD"\
       }]\
     ]],\
+    ["cluster-key-slot", [\
+      ["npm:1.1.2", {\
+        "packageLocation": "./.yarn/cache/cluster-key-slot-npm-1.1.2-0571a28825-516ed8b5e1.zip/node_modules/cluster-key-slot/",\
+        "packageDependencies": [\
+          ["cluster-key-slot", "npm:1.1.2"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
     ["co", [\
       ["npm:4.6.0", {\
         "packageLocation": "./.yarn/cache/co-npm-4.6.0-03f2d1feb6-a5d9f37091.zip/node_modules/co/",\
@@ -6896,23 +7011,27 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["connect-redis", [\
-      ["npm:7.1.1", {\
-        "packageLocation": "./.yarn/cache/connect-redis-npm-7.1.1-e1ca4e05df-1a08013567.zip/node_modules/connect-redis/",\
+      ["npm:10.0.0", {\
+        "packageLocation": "./.yarn/cache/connect-redis-npm-10.0.0-4257aba792-6263130357.zip/node_modules/connect-redis/",\
         "packageDependencies": [\
-          ["connect-redis", "npm:7.1.1"]\
+          ["connect-redis", "npm:10.0.0"]\
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:4988fc10d27710cdb3e57dc0e556fd1d3b78e0a4d35d5725b1ddaa965a40cf5f6ea242a6d7b282a5264da04a4e9f3a153d26f33d87257cd2a848cb2105ced64c#npm:7.1.1", {\
-        "packageLocation": "./.yarn/__virtual__/connect-redis-virtual-04efdc45c0/0/cache/connect-redis-npm-7.1.1-e1ca4e05df-1a08013567.zip/node_modules/connect-redis/",\
+      ["virtual:4988fc10d27710cdb3e57dc0e556fd1d3b78e0a4d35d5725b1ddaa965a40cf5f6ea242a6d7b282a5264da04a4e9f3a153d26f33d87257cd2a848cb2105ced64c#npm:10.0.0", {\
+        "packageLocation": "./.yarn/__virtual__/connect-redis-virtual-fcc527a81d/0/cache/connect-redis-npm-10.0.0-4257aba792-6263130357.zip/node_modules/connect-redis/",\
         "packageDependencies": [\
           ["@types/express-session", null],\
-          ["connect-redis", "virtual:4988fc10d27710cdb3e57dc0e556fd1d3b78e0a4d35d5725b1ddaa965a40cf5f6ea242a6d7b282a5264da04a4e9f3a153d26f33d87257cd2a848cb2105ced64c#npm:7.1.1"],\
-          ["express-session", "npm:1.19.0"]\
+          ["@types/redis", null],\
+          ["connect-redis", "virtual:4988fc10d27710cdb3e57dc0e556fd1d3b78e0a4d35d5725b1ddaa965a40cf5f6ea242a6d7b282a5264da04a4e9f3a153d26f33d87257cd2a848cb2105ced64c#npm:10.0.0"],\
+          ["express-session", "npm:1.19.0"],\
+          ["redis", "npm:5.12.5"]\
         ],\
         "packagePeers": [\
           "@types/express-session",\
-          "express-session"\
+          "@types/redis",\
+          "express-session",\
+          "redis"\
         ],\
         "linkType": "HARD"\
       }]\
@@ -7369,15 +7488,6 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./.yarn/cache/delayed-stream-npm-1.0.0-c5a4c4cc02-46fe6e83e2.zip/node_modules/delayed-stream/",\
         "packageDependencies": [\
           ["delayed-stream", "npm:1.0.0"]\
-        ],\
-        "linkType": "HARD"\
-      }]\
-    ]],\
-    ["denque", [\
-      ["npm:2.1.0", {\
-        "packageLocation": "./.yarn/cache/denque-npm-2.1.0-578d0b6297-8ea0532157.zip/node_modules/denque/",\
-        "packageDependencies": [\
-          ["denque", "npm:2.1.0"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -9546,20 +9656,6 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./.yarn/cache/invisi-data-npm-1.2.0-a45cefd123-634ebb90ed.zip/node_modules/invisi-data/",\
         "packageDependencies": [\
           ["invisi-data", "npm:1.2.0"]\
-        ],\
-        "linkType": "HARD"\
-      }]\
-    ]],\
-    ["ioredis", [\
-      ["npm:6.1.1", {\
-        "packageLocation": "./.yarn/cache/ioredis-npm-6.1.1-fcaec5733f-a362bb6a98.zip/node_modules/ioredis/",\
-        "packageDependencies": [\
-          ["@ioredis/commands", "npm:2.4.0"],\
-          ["debug", "virtual:643ed7cc338bcf145a82d8b05b3bef6bcf150ca545df386225596f10ce53cc90b88b3ca83e348ade1ccea5f3f8e76c92d2f0e2ba544da60d40aff9921c56872d#npm:4.4.3"],\
-          ["denque", "npm:2.1.0"],\
-          ["ioredis", "npm:6.1.1"],\
-          ["redis-errors", "npm:1.2.0"],\
-          ["standard-as-callback", "npm:2.1.0"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -12355,7 +12451,7 @@ const RAW_RUNTIME_STATE =
           ["compression", "npm:1.8.2"],\
           ["concurrently", "npm:10.1.0"],\
           ["config", "npm:4.4.2"],\
-          ["connect-redis", "virtual:4988fc10d27710cdb3e57dc0e556fd1d3b78e0a4d35d5725b1ddaa965a40cf5f6ea242a6d7b282a5264da04a4e9f3a153d26f33d87257cd2a848cb2105ced64c#npm:7.1.1"],\
+          ["connect-redis", "virtual:4988fc10d27710cdb3e57dc0e556fd1d3b78e0a4d35d5725b1ddaa965a40cf5f6ea242a6d7b282a5264da04a4e9f3a153d26f33d87257cd2a848cb2105ced64c#npm:10.0.0"],\
           ["cookie-parser", "npm:1.4.7"],\
           ["csrf-sync", "npm:4.2.1"],\
           ["debug", "virtual:643ed7cc338bcf145a82d8b05b3bef6bcf150ca545df386225596f10ce53cc90b88b3ca83e348ade1ccea5f3f8e76c92d2f0e2ba544da60d40aff9921c56872d#npm:4.4.3"],\
@@ -12369,7 +12465,6 @@ const RAW_RUNTIME_STATE =
           ["helmet", "npm:8.3.1"],\
           ["i18next", "virtual:4988fc10d27710cdb3e57dc0e556fd1d3b78e0a4d35d5725b1ddaa965a40cf5f6ea242a6d7b282a5264da04a4e9f3a153d26f33d87257cd2a848cb2105ced64c#npm:26.7.2"],\
           ["immutable", "npm:5.2.1"],\
-          ["ioredis", "npm:6.1.1"],\
           ["js-yaml", "npm:5.5.1"],\
           ["jsonwebtoken", "npm:9.0.3"],\
           ["lodash", "npm:4.18.1"],\
@@ -12385,6 +12480,7 @@ const RAW_RUNTIME_STATE =
           ["playwright", "npm:1.65.2"],\
           ["protected-characteristics-frontend", "workspace:."],\
           ["proxyquire", "npm:2.1.3"],\
+          ["redis", "npm:5.12.5"],\
           ["require-directory", "npm:2.1.1"],\
           ["rewire", "npm:9.0.1"],\
           ["sanitize-html", "npm:2.18.2"],\
@@ -12637,11 +12733,16 @@ const RAW_RUNTIME_STATE =
         "linkType": "HARD"\
       }]\
     ]],\
-    ["redis-errors", [\
-      ["npm:1.2.0", {\
-        "packageLocation": "./.yarn/cache/redis-errors-npm-1.2.0-a81fd9b0f1-001c11f63d.zip/node_modules/redis-errors/",\
+    ["redis", [\
+      ["npm:5.12.5", {\
+        "packageLocation": "./.yarn/cache/redis-npm-5.12.5-dcc3a7e4f9-6a1a2b8529.zip/node_modules/redis/",\
         "packageDependencies": [\
-          ["redis-errors", "npm:1.2.0"]\
+          ["@redis/bloom", "virtual:dcc3a7e4f9110b18e1a1f080d338e0fdac5503fadd1749ff43757d9367fc9334dafdd28cea475f4889726b01828d8aca52ddc54edea09ffc5cd007e80ef05e58#npm:5.12.5"],\
+          ["@redis/client", "virtual:dcc3a7e4f9110b18e1a1f080d338e0fdac5503fadd1749ff43757d9367fc9334dafdd28cea475f4889726b01828d8aca52ddc54edea09ffc5cd007e80ef05e58#npm:5.12.5"],\
+          ["@redis/json", "virtual:dcc3a7e4f9110b18e1a1f080d338e0fdac5503fadd1749ff43757d9367fc9334dafdd28cea475f4889726b01828d8aca52ddc54edea09ffc5cd007e80ef05e58#npm:5.12.5"],\
+          ["@redis/search", "virtual:dcc3a7e4f9110b18e1a1f080d338e0fdac5503fadd1749ff43757d9367fc9334dafdd28cea475f4889726b01828d8aca52ddc54edea09ffc5cd007e80ef05e58#npm:5.12.5"],\
+          ["@redis/time-series", "virtual:dcc3a7e4f9110b18e1a1f080d338e0fdac5503fadd1749ff43757d9367fc9334dafdd28cea475f4889726b01828d8aca52ddc54edea09ffc5cd007e80ef05e58#npm:5.12.5"],\
+          ["redis", "npm:5.12.5"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -13363,15 +13464,6 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./.yarn/cache/stack-trace-npm-0.0.10-9460b173e1-7bd633f0e9.zip/node_modules/stack-trace/",\
         "packageDependencies": [\
           ["stack-trace", "npm:0.0.10"]\
-        ],\
-        "linkType": "HARD"\
-      }]\
-    ]],\
-    ["standard-as-callback", [\
-      ["npm:2.1.0", {\
-        "packageLocation": "./.yarn/cache/standard-as-callback-npm-2.1.0-8e47620bd4-88bec83ee2.zip/node_modules/standard-as-callback/",\
-        "packageDependencies": [\
-          ["standard-as-callback", "npm:2.1.0"]\
         ],\
         "linkType": "HARD"\
       }]\
