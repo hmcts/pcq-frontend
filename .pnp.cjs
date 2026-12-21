@@ -34,7 +34,7 @@ const RAW_RUNTIME_STATE =
           ["@hmcts/nodejs-healthcheck", "npm:1.8.6"],\
           ["@hmcts/playwright-common", "virtual:4988fc10d27710cdb3e57dc0e556fd1d3b78e0a4d35d5725b1ddaa965a40cf5f6ea242a6d7b282a5264da04a4e9f3a153d26f33d87257cd2a848cb2105ced64c#npm:1.1.8"],\
           ["@hmcts/properties-volume", "npm:1.4.1"],\
-          ["@launchdarkly/node-server-sdk", "npm:9.17.3"],\
+          ["@launchdarkly/node-server-sdk", "npm:9.18.1"],\
           ["@parcel/watcher", "npm:2.6.0"],\
           ["@playwright/test", "npm:1.65.2"],\
           ["@stryker-mutator/core", "npm:10.1.1"],\
@@ -2336,41 +2336,41 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@launchdarkly/eventsource", [\
-      ["npm:0.2.7", {\
-        "packageLocation": "./.yarn/cache/@launchdarkly-eventsource-npm-0.2.7-8ee1d82348-7bf001f42e.zip/node_modules/@launchdarkly/eventsource/",\
+      ["npm:0.2.8", {\
+        "packageLocation": "./.yarn/cache/@launchdarkly-eventsource-npm-0.2.8-d9c2ae4b8c-4336ae5026.zip/node_modules/@launchdarkly/eventsource/",\
         "packageDependencies": [\
-          ["@launchdarkly/eventsource", "npm:0.2.7"]\
+          ["@launchdarkly/eventsource", "npm:0.2.8"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@launchdarkly/js-sdk-common", [\
-      ["npm:2.33.0", {\
-        "packageLocation": "./.yarn/cache/@launchdarkly-js-sdk-common-npm-2.33.0-65c694e0d9-2b698ad059.zip/node_modules/@launchdarkly/js-sdk-common/",\
+      ["npm:2.34.0", {\
+        "packageLocation": "./.yarn/cache/@launchdarkly-js-sdk-common-npm-2.34.0-e61d116a37-d715888117.zip/node_modules/@launchdarkly/js-sdk-common/",\
         "packageDependencies": [\
-          ["@launchdarkly/js-sdk-common", "npm:2.33.0"]\
+          ["@launchdarkly/js-sdk-common", "npm:2.34.0"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@launchdarkly/js-server-sdk-common", [\
-      ["npm:2.27.1", {\
-        "packageLocation": "./.yarn/cache/@launchdarkly-js-server-sdk-common-npm-2.27.1-4a6379e109-2742cc3b11.zip/node_modules/@launchdarkly/js-server-sdk-common/",\
+      ["npm:2.28.1", {\
+        "packageLocation": "./.yarn/cache/@launchdarkly-js-server-sdk-common-npm-2.28.1-b36ffc1f8f-4ca4e8c94c.zip/node_modules/@launchdarkly/js-server-sdk-common/",\
         "packageDependencies": [\
-          ["@launchdarkly/js-sdk-common", "npm:2.33.0"],\
-          ["@launchdarkly/js-server-sdk-common", "npm:2.27.1"],\
+          ["@launchdarkly/js-sdk-common", "npm:2.34.0"],\
+          ["@launchdarkly/js-server-sdk-common", "npm:2.28.1"],\
           ["semver", "npm:7.8.6"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@launchdarkly/node-server-sdk", [\
-      ["npm:9.17.3", {\
-        "packageLocation": "./.yarn/cache/@launchdarkly-node-server-sdk-npm-9.17.3-0f50a35b4e-b50e83d6ab.zip/node_modules/@launchdarkly/node-server-sdk/",\
+      ["npm:9.18.1", {\
+        "packageLocation": "./.yarn/cache/@launchdarkly-node-server-sdk-npm-9.18.1-15d8e1e894-edaa93649d.zip/node_modules/@launchdarkly/node-server-sdk/",\
         "packageDependencies": [\
-          ["@launchdarkly/eventsource", "npm:0.2.7"],\
-          ["@launchdarkly/js-server-sdk-common", "npm:2.27.1"],\
-          ["@launchdarkly/node-server-sdk", "npm:9.17.3"],\
+          ["@launchdarkly/eventsource", "npm:0.2.8"],\
+          ["@launchdarkly/js-server-sdk-common", "npm:2.28.1"],\
+          ["@launchdarkly/node-server-sdk", "npm:9.18.1"],\
           ["https-proxy-agent", "npm:7.0.6"]\
         ],\
         "linkType": "HARD"\
@@ -12337,7 +12337,7 @@ const RAW_RUNTIME_STATE =
           ["@hmcts/nodejs-healthcheck", "npm:1.8.6"],\
           ["@hmcts/playwright-common", "virtual:4988fc10d27710cdb3e57dc0e556fd1d3b78e0a4d35d5725b1ddaa965a40cf5f6ea242a6d7b282a5264da04a4e9f3a153d26f33d87257cd2a848cb2105ced64c#npm:1.1.8"],\
           ["@hmcts/properties-volume", "npm:1.4.1"],\
-          ["@launchdarkly/node-server-sdk", "npm:9.17.3"],\
+          ["@launchdarkly/node-server-sdk", "npm:9.18.1"],\
           ["@parcel/watcher", "npm:2.6.0"],\
           ["@playwright/test", "npm:1.65.2"],\
           ["@stryker-mutator/core", "npm:10.1.1"],\
