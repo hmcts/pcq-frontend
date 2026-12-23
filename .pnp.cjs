@@ -1760,7 +1760,7 @@ const RAW_RUNTIME_STATE =
         "packageDependencies": [\
           ["@hono/node-server", "virtual:66a8f9947b025f074a36cb8ad8c19b7e803941cc10a7fbf2dfb7f06d3bbf0e595fdaaf841c3df38de477a7ff59674b52579dbc5e75c6f33daebdc3078bf8950c#npm:2.1.9"],\
           ["@types/hono", null],\
-          ["hono", "npm:4.13.19"]\
+          ["hono", "npm:4.13.27"]\
         ],\
         "packagePeers": [\
           "@types/hono",\
@@ -2410,7 +2410,7 @@ const RAW_RUNTIME_STATE =
           ["eventsource-parser", "npm:3.1.1"],\
           ["express", "npm:5.2.1"],\
           ["express-rate-limit", "virtual:66a8f9947b025f074a36cb8ad8c19b7e803941cc10a7fbf2dfb7f06d3bbf0e595fdaaf841c3df38de477a7ff59674b52579dbc5e75c6f33daebdc3078bf8950c#npm:8.7.0"],\
-          ["hono", "npm:4.13.19"],\
+          ["hono", "npm:4.13.27"],\
           ["jose", "npm:6.2.12"],\
           ["json-schema-typed", "npm:8.0.2"],\
           ["pkce-challenge", "npm:5.0.1"],\
@@ -9171,10 +9171,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["hono", [\
-      ["npm:4.13.19", {\
-        "packageLocation": "./.yarn/cache/hono-npm-4.13.19-675d7b5b3f-6412590d31.zip/node_modules/hono/",\
+      ["npm:4.13.27", {\
+        "packageLocation": "./.yarn/cache/hono-npm-4.13.27-fc6739057d-189acb042d.zip/node_modules/hono/",\
         "packageDependencies": [\
-          ["hono", "npm:4.13.19"]\
+          ["hono", "npm:4.13.27"]\
         ],\
         "linkType": "HARD"\
       }]\
