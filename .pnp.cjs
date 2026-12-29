@@ -39,7 +39,7 @@ const RAW_RUNTIME_STATE =
           ["@playwright/test", "npm:1.65.2"],\
           ["@stryker-mutator/core", "npm:10.1.1"],\
           ["@stryker-mutator/mocha-runner", "virtual:4988fc10d27710cdb3e57dc0e556fd1d3b78e0a4d35d5725b1ddaa965a40cf5f6ea242a6d7b282a5264da04a4e9f3a153d26f33d87257cd2a848cb2105ced64c#npm:10.1.1"],\
-          ["ajv", "npm:8.20.0"],\
+          ["ajv", "npm:8.21.0"],\
           ["ajv-formats", "virtual:4988fc10d27710cdb3e57dc0e556fd1d3b78e0a4d35d5725b1ddaa965a40cf5f6ea242a6d7b282a5264da04a4e9f3a153d26f33d87257cd2a848cb2105ced64c#npm:3.0.1"],\
           ["app", "link:./app::locator=protected-characteristics-frontend%40workspace%3A."],\
           ["applicationinsights", "npm:3.17.1"],\
@@ -1502,7 +1502,7 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./.yarn/cache/@eslint-eslintrc-npm-3.3.7-53b0368519-8d778a0f3d.zip/node_modules/@eslint/eslintrc/",\
         "packageDependencies": [\
           ["@eslint/eslintrc", "npm:3.3.7"],\
-          ["ajv", "npm:6.15.0"],\
+          ["ajv", "npm:6.15.1"],\
           ["debug", "virtual:643ed7cc338bcf145a82d8b05b3bef6bcf150ca545df386225596f10ce53cc90b88b3ca83e348ade1ccea5f3f8e76c92d2f0e2ba544da60d40aff9921c56872d#npm:4.4.3"],\
           ["espree", "npm:10.4.0"],\
           ["globals", "npm:14.0.0"],\
@@ -2401,7 +2401,7 @@ const RAW_RUNTIME_STATE =
           ["@modelcontextprotocol/sdk", "virtual:ed8292ddf01ac46dad572ad0d275acc3c37f023b584ef90404e837ae53a9e9db7bb00256a394d45dbe6cbb34f9dca79b6568af62338567a9e7b923e885e47dce#npm:1.32.1"],\
           ["@types/cfworker__json-schema", null],\
           ["@types/zod", null],\
-          ["ajv", "npm:8.20.0"],\
+          ["ajv", "npm:8.21.0"],\
           ["ajv-formats", "virtual:4988fc10d27710cdb3e57dc0e556fd1d3b78e0a4d35d5725b1ddaa965a40cf5f6ea242a6d7b282a5264da04a4e9f3a153d26f33d87257cd2a848cb2105ced64c#npm:3.0.1"],\
           ["content-type", "npm:1.0.5"],\
           ["cors", "npm:2.8.6"],\
@@ -5441,10 +5441,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["ajv", [\
-      ["npm:6.15.0", {\
-        "packageLocation": "./.yarn/cache/ajv-npm-6.15.0-0a6bf8fa72-0916dda09c.zip/node_modules/ajv/",\
+      ["npm:6.15.1", {\
+        "packageLocation": "./.yarn/cache/ajv-npm-6.15.1-97c576cdcb-de51c488fc.zip/node_modules/ajv/",\
         "packageDependencies": [\
-          ["ajv", "npm:6.15.0"],\
+          ["ajv", "npm:6.15.1"],\
           ["fast-deep-equal", "npm:3.1.3"],\
           ["fast-json-stable-stringify", "npm:2.1.0"],\
           ["json-schema-traverse", "npm:0.4.1"],\
@@ -5457,6 +5457,17 @@ const RAW_RUNTIME_STATE =
         "packageDependencies": [\
           ["ajv", "npm:8.20.0"],\
           ["fast-deep-equal", "npm:3.1.3"],\
+          ["fast-uri", "npm:3.1.9"],\
+          ["json-schema-traverse", "npm:1.0.0"],\
+          ["require-from-string", "npm:2.0.2"]\
+        ],\
+        "linkType": "HARD"\
+      }],\
+      ["npm:8.21.0", {\
+        "packageLocation": "./.yarn/cache/ajv-npm-8.21.0-2230a90164-81b8e6fa51.zip/node_modules/ajv/",\
+        "packageDependencies": [\
+          ["ajv", "npm:8.21.0"],\
+          ["fast-deep-equal", "npm:3.1.5"],\
           ["fast-uri", "npm:3.1.9"],\
           ["json-schema-traverse", "npm:1.0.0"],\
           ["require-from-string", "npm:2.0.2"]\
@@ -5476,7 +5487,7 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./.yarn/__virtual__/ajv-formats-virtual-6803676899/0/cache/ajv-formats-npm-3.0.1-2662cf5b12-5679b9f9ce.zip/node_modules/ajv-formats/",\
         "packageDependencies": [\
           ["@types/ajv", null],\
-          ["ajv", "npm:8.20.0"],\
+          ["ajv", "npm:8.21.0"],\
           ["ajv-formats", "virtual:4988fc10d27710cdb3e57dc0e556fd1d3b78e0a4d35d5725b1ddaa965a40cf5f6ea242a6d7b282a5264da04a4e9f3a153d26f33d87257cd2a848cb2105ced64c#npm:3.0.1"]\
         ],\
         "packagePeers": [\
@@ -5498,7 +5509,7 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./.yarn/__virtual__/ajv-keywords-virtual-2f32148f8b/0/cache/ajv-keywords-npm-5.1.0-ee670a3944-5021f96ab7.zip/node_modules/ajv-keywords/",\
         "packageDependencies": [\
           ["@types/ajv", null],\
-          ["ajv", "npm:8.20.0"],\
+          ["ajv", "npm:8.21.0"],\
           ["ajv-keywords", "virtual:defee796f820cfe4189f7e9dc9053b9584cc3013e7a0a7983136904ab9ef3ac42e55ac1dd3ef7221568fbefa4dd45ad5447a7870d14f825b68aa8042d249ab30#npm:5.1.0"],\
           ["fast-deep-equal", "npm:3.1.3"]\
         ],\
@@ -7953,7 +7964,7 @@ const RAW_RUNTIME_STATE =
           ["@humanwhocodes/retry", "npm:0.4.3"],\
           ["@types/estree", "npm:1.0.9"],\
           ["@types/jiti", null],\
-          ["ajv", "npm:6.15.0"],\
+          ["ajv", "npm:6.15.1"],\
           ["cross-spawn", "npm:7.0.6"],\
           ["debug", "virtual:643ed7cc338bcf145a82d8b05b3bef6bcf150ca545df386225596f10ce53cc90b88b3ca83e348ade1ccea5f3f8e76c92d2f0e2ba544da60d40aff9921c56872d#npm:4.4.3"],\
           ["escape-string-regexp", "npm:4.0.0"],\
@@ -7998,7 +8009,7 @@ const RAW_RUNTIME_STATE =
           ["@humanwhocodes/retry", "npm:0.4.3"],\
           ["@types/estree", "npm:1.0.9"],\
           ["@types/jiti", null],\
-          ["ajv", "npm:6.15.0"],\
+          ["ajv", "npm:6.15.1"],\
           ["chalk", "npm:4.1.2"],\
           ["cross-spawn", "npm:7.0.6"],\
           ["debug", "virtual:643ed7cc338bcf145a82d8b05b3bef6bcf150ca545df386225596f10ce53cc90b88b3ca83e348ade1ccea5f3f8e76c92d2f0e2ba544da60d40aff9921c56872d#npm:4.4.3"],\
@@ -8373,6 +8384,13 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./.yarn/cache/fast-deep-equal-npm-3.1.3-790edcfcf5-e21a9d8d84.zip/node_modules/fast-deep-equal/",\
         "packageDependencies": [\
           ["fast-deep-equal", "npm:3.1.3"]\
+        ],\
+        "linkType": "HARD"\
+      }],\
+      ["npm:3.1.5", {\
+        "packageLocation": "./.yarn/cache/fast-deep-equal-npm-3.1.5-0e05610e9a-ed46fb738c.zip/node_modules/fast-deep-equal/",\
+        "packageDependencies": [\
+          ["fast-deep-equal", "npm:3.1.5"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -10459,7 +10477,7 @@ const RAW_RUNTIME_STATE =
         "packageDependencies": [\
           ["@paulirish/trace_engine", "npm:0.0.65"],\
           ["@sentry/node", "npm:10.75.3"],\
-          ["ajv", "npm:8.20.0"],\
+          ["ajv", "npm:8.21.0"],\
           ["ajv-formats", "virtual:4988fc10d27710cdb3e57dc0e556fd1d3b78e0a4d35d5725b1ddaa965a40cf5f6ea242a6d7b282a5264da04a4e9f3a153d26f33d87257cd2a848cb2105ced64c#npm:3.0.1"],\
           ["axe-core", "npm:4.13.0"],\
           ["chrome-launcher", "npm:1.2.1"],\
@@ -12342,7 +12360,7 @@ const RAW_RUNTIME_STATE =
           ["@playwright/test", "npm:1.65.2"],\
           ["@stryker-mutator/core", "npm:10.1.1"],\
           ["@stryker-mutator/mocha-runner", "virtual:4988fc10d27710cdb3e57dc0e556fd1d3b78e0a4d35d5725b1ddaa965a40cf5f6ea242a6d7b282a5264da04a4e9f3a153d26f33d87257cd2a848cb2105ced64c#npm:10.1.1"],\
-          ["ajv", "npm:8.20.0"],\
+          ["ajv", "npm:8.21.0"],\
           ["ajv-formats", "virtual:4988fc10d27710cdb3e57dc0e556fd1d3b78e0a4d35d5725b1ddaa965a40cf5f6ea242a6d7b282a5264da04a4e9f3a153d26f33d87257cd2a848cb2105ced64c#npm:3.0.1"],\
           ["app", "link:./app::locator=protected-characteristics-frontend%40workspace%3A."],\
           ["applicationinsights", "npm:3.17.1"],\
@@ -12981,7 +12999,7 @@ const RAW_RUNTIME_STATE =
         "packageDependencies": [\
           ["@types/json-schema", "npm:7.0.15"],\
           ["@types/webpack", null],\
-          ["ajv", "npm:8.20.0"],\
+          ["ajv", "npm:8.21.0"],\
           ["ajv-formats", "virtual:4988fc10d27710cdb3e57dc0e556fd1d3b78e0a4d35d5725b1ddaa965a40cf5f6ea242a6d7b282a5264da04a4e9f3a153d26f33d87257cd2a848cb2105ced64c#npm:3.0.1"],\
           ["ajv-keywords", "virtual:defee796f820cfe4189f7e9dc9053b9584cc3013e7a0a7983136904ab9ef3ac42e55ac1dd3ef7221568fbefa4dd45ad5447a7870d14f825b68aa8042d249ab30#npm:5.1.0"],\
           ["schema-utils", "virtual:3cde946c8c0b19e542eb75127c6514f75daf2fb4207ab723ba8dc4198120eaff02eaa4b6cdadc0b5fa7b99e314cf1883e7cddf56250ae12670f77b5ad10b1120#npm:4.8.5"],\
