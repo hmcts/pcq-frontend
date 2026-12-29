@@ -67,7 +67,7 @@ const RAW_RUNTIME_STATE =
           ["i18next", "virtual:4988fc10d27710cdb3e57dc0e556fd1d3b78e0a4d35d5725b1ddaa965a40cf5f6ea242a6d7b282a5264da04a4e9f3a153d26f33d87257cd2a848cb2105ced64c#npm:26.7.2"],\
           ["immutable", "npm:5.2.1"],\
           ["ioredis", "npm:6.1.1"],\
-          ["js-yaml", "npm:5.5.1"],\
+          ["js-yaml", "npm:5.6.2"],\
           ["jsonwebtoken", "npm:9.0.3"],\
           ["lodash", "npm:4.18.1"],\
           ["mocha", "npm:11.8.0"],\
@@ -10237,11 +10237,11 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "HARD"\
       }],\
-      ["npm:5.5.1", {\
-        "packageLocation": "./.yarn/cache/js-yaml-npm-5.5.1-1334f757a7-8fda01150e.zip/node_modules/js-yaml/",\
+      ["npm:5.6.2", {\
+        "packageLocation": "./.yarn/cache/js-yaml-npm-5.6.2-96dee0c417-5b75f65c23.zip/node_modules/js-yaml/",\
         "packageDependencies": [\
           ["argparse", "npm:3.0.3"],\
-          ["js-yaml", "npm:5.5.1"]\
+          ["js-yaml", "npm:5.6.2"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -11165,7 +11165,7 @@ const RAW_RUNTIME_STATE =
           ["glob", "npm:13.0.6"],\
           ["is-path-inside", "npm:4.0.0"],\
           ["is-unicode-supported", "npm:0.1.0"],\
-          ["js-yaml", "npm:5.5.1"],\
+          ["js-yaml", "npm:5.6.2"],\
           ["minimatch", "npm:10.2.6"],\
           ["mocha", "npm:12.0.3"],\
           ["ms", "npm:2.1.3"],\
@@ -12370,7 +12370,7 @@ const RAW_RUNTIME_STATE =
           ["i18next", "virtual:4988fc10d27710cdb3e57dc0e556fd1d3b78e0a4d35d5725b1ddaa965a40cf5f6ea242a6d7b282a5264da04a4e9f3a153d26f33d87257cd2a848cb2105ced64c#npm:26.7.2"],\
           ["immutable", "npm:5.2.1"],\
           ["ioredis", "npm:6.1.1"],\
-          ["js-yaml", "npm:5.5.1"],\
+          ["js-yaml", "npm:5.6.2"],\
           ["jsonwebtoken", "npm:9.0.3"],\
           ["lodash", "npm:4.18.1"],\
           ["mocha", "npm:11.8.0"],\
@@ -14464,7 +14464,7 @@ const RAW_RUNTIME_STATE =
           ["commander", "npm:14.0.3"],\
           ["envinfo", "npm:7.21.0"],\
           ["interpret", "npm:3.1.1"],\
-          ["js-yaml", "npm:5.5.1"],\
+          ["js-yaml", "npm:5.6.2"],\
           ["json5", null],\
           ["rechoir", "npm:1.0.0"],\
           ["toml", null],\
