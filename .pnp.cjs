@@ -1637,10 +1637,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@grpc/grpc-js", [\
-      ["npm:1.14.5", {\
-        "packageLocation": "./.yarn/cache/@grpc-grpc-js-npm-1.14.5-c688c33830-3be7fe0105.zip/node_modules/@grpc/grpc-js/",\
+      ["npm:1.14.7", {\
+        "packageLocation": "./.yarn/cache/@grpc-grpc-js-npm-1.14.7-bb1a4469d0-12577c029c.zip/node_modules/@grpc/grpc-js/",\
         "packageDependencies": [\
-          ["@grpc/grpc-js", "npm:1.14.5"],\
+          ["@grpc/grpc-js", "npm:1.14.7"],\
           ["@grpc/proto-loader", "npm:0.8.1"],\
           ["@js-sdsl/ordered-map", "npm:4.4.2"]\
         ],\
@@ -3454,7 +3454,7 @@ const RAW_RUNTIME_STATE =
       ["virtual:f518ac9c78ba7883630c7b63d0cbec68e45f3f5dc52971e2902e72cfab58b82e1eb5c98b8b51a57dd2357e118df540fb735d7f50d26f554197b335f17ad544ac#npm:0.223.2", {\
         "packageLocation": "./.yarn/__virtual__/@opentelemetry-otlp-grpc-exporter-base-virtual-555afc0c81/0/cache/@opentelemetry-otlp-grpc-exporter-base-npm-0.223.2-42f03c4479-07b5d022f0.zip/node_modules/@opentelemetry/otlp-grpc-exporter-base/",\
         "packageDependencies": [\
-          ["@grpc/grpc-js", "npm:1.14.5"],\
+          ["@grpc/grpc-js", "npm:1.14.7"],\
           ["@opentelemetry/api", "npm:1.9.1"],\
           ["@opentelemetry/core", "virtual:f518ac9c78ba7883630c7b63d0cbec68e45f3f5dc52971e2902e72cfab58b82e1eb5c98b8b51a57dd2357e118df540fb735d7f50d26f554197b335f17ad544ac#npm:2.12.1"],\
           ["@opentelemetry/otlp-exporter-base", "virtual:f518ac9c78ba7883630c7b63d0cbec68e45f3f5dc52971e2902e72cfab58b82e1eb5c98b8b51a57dd2357e118df540fb735d7f50d26f554197b335f17ad544ac#npm:0.223.2"],\
